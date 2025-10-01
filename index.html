@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Fashion Recommender</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="app-header">
+            <h1>AI Fashion Recommender</h1>
+            <p>Personalized fashion recommendations powered by Naïve Bayes classification</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- User Input Section -->
+            <section class="card input-section">
+                <div class="card__body">
+                    <h2>Your Profile</h2>
+                    
+                    <!-- Body Measurements -->
+                    <div class="measurements-grid">
+                        <div class="form-group">
+                            <label class="form-label" for="bust">Bust (inches)</label>
+                            <input type="number" id="bust" class="form-control" placeholder="36" min="28" max="50">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="waist">Waist (inches)</label>
+                            <input type="number" id="waist" class="form-control" placeholder="28" min="24" max="45">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="hips">Hips (inches)</label>
+                            <input type="number" id="hips" class="form-control" placeholder="38" min="30" max="50">
+                        </div>
+                    </div>
+
+                    <!-- Style Preferences -->
+                    <div class="form-group">
+                        <label class="form-label">Style Preference</label>
+                        <select id="stylePreference" class="form-control">
+                            <option value="Classic">Classic</option>
+                            <option value="Trendy">Trendy</option>
+                            <option value="Bohemian">Bohemian</option>
+                            <option value="Minimalist">Minimalist</option>
+                        </select>
+                    </div>
+
+                    <!-- Occasion -->
+                    <div class="form-group">
+                        <label class="form-label">Occasion</label>
+                        <select id="occasion" class="form-control">
+                            <option value="Casual">Casual</option>
+                            <option value="Formal">Formal</option>
+                            <option value="Party">Party</option>
+                            <option value="Sport">Sport</option>
+                        </select>
+                    </div>
+
+                    <!-- Color Preferences -->
+                    <div class="form-group">
+                        <label class="form-label">Preferred Colors</label>
+                        <div class="color-preferences">
+                            <label class="color-option">
+                                <input type="checkbox" value="Black" checked>
+                                <span class="color-swatch" style="background-color: #000"></span>
+                                <span>Black</span>
+                            </label>
+                            <label class="color-option">
+                                <input type="checkbox" value="White" checked>
+                                <span class="color-swatch" style="background-color: #fff"></span>
+                                <span>White</span>
+                            </label>
+                            <label class="color-option">
+                                <input type="checkbox" value="Blue">
+                                <span class="color-swatch" style="background-color: #4A90E2"></span>
+                                <span>Blue</span>
+                            </label>
+                            <label class="color-option">
+                                <input type="checkbox" value="Red">
+                                <span class="color-swatch" style="background-color: #E74C3C"></span>
+                                <span>Red</span>
+                            </label>
+                            <label class="color-option">
+                                <input type="checkbox" value="Green">
+                                <span class="color-swatch" style="background-color: #27AE60"></span>
+                                <span>Green</span>
+                            </label>
+                            <label class="color-option">
+                                <input type="checkbox" value="Pink">
+                                <span class="color-swatch" style="background-color: #E91E63"></span>
+                                <span>Pink</span>
+                            </label>
+                            <label class="color-option">
+                                <input type="checkbox" value="Purple">
+                                <span class="color-swatch" style="background-color: #9B59B6"></span>
+                                <span>Purple</span>
+                            </label>
+                            <label class="color-option">
+                                <input type="checkbox" value="Grey">
+                                <span class="color-swatch" style="background-color: #95A5A6"></span>
+                                <span>Grey</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Budget Range -->
+                    <div class="form-group">
+                        <label class="form-label">Budget Range: $<span id="budgetValue">25 - 150</span></label>
+                        <div class="budget-slider">
+                            <input type="range" id="minBudget" min="25" max="200" value="25" class="slider">
+                            <input type="range" id="maxBudget" min="25" max="200" value="150" class="slider">
+                        </div>
+                    </div>
+
+                    <button id="getRecommendations" class="btn btn--primary btn--full-width">Get Personalized Recommendations</button>
+                </div>
+            </section>
+
+            <!-- Body Type Classification -->
+            <section class="card body-type-section">
+                <div class="card__body">
+                    <h3>Your Body Type</h3>
+                    <div id="bodyTypeResult" class="body-type-result">
+                        <div class="body-type-placeholder">Enter your measurements to see your body type classification</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Styling Guidelines Panel -->
+            <section class="card styling-guidelines">
+                <div class="card__body">
+                    <div class="guidelines-header" id="guidelinesToggle">
+                        <h3>Styling Guidelines for Your Body Type</h3>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div id="guidelinesContent" class="guidelines-content hidden">
+                        <div id="stylingTips" class="styling-tips">
+                            <p>Complete your profile to see personalized styling tips!</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Fashion Recommendations -->
+            <section class="recommendations-section">
+                <div class="recommendations-header">
+                    <h2>Personalized Recommendations</h2>
+                    <div class="filter-controls">
+                        <select id="filterOccasion" class="form-control filter-select">
+                            <option value="">All Occasions</option>
+                            <option value="Casual">Casual</option>
+                            <option value="Formal">Formal</option>
+                            <option value="Party">Party</option>
+                            <option value="Sport">Sport</option>
+                        </select>
+                        <select id="filterColor" class="form-control filter-select">
+                            <option value="">All Colors</option>
+                            <option value="Black">Black</option>
+                            <option value="White">White</option>
+                            <option value="Blue">Blue</option>
+                            <option value="Red">Red</option>
+                            <option value="Green">Green</option>
+                            <option value="Pink">Pink</option>
+                            <option value="Purple">Purple</option>
+                            <option value="Grey">Grey</option>
+                        </select>
+                        <button id="refreshRecommendations" class="btn btn--secondary">Get New Recommendations</button>
+                    </div>
+                </div>
+                <div id="recommendationsGrid" class="recommendations-grid">
+                    <div class="recommendations-placeholder">
+                        <p>Get personalized recommendations by completing your profile above!</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Architecture Diagram -->
+        <section class="card architecture-section">
+            <div class="card__body">
+                <h3>AI Recommendation System Architecture</h3>
+                <div class="architecture-image">
+                    <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/496b2ea4d00c9364fdfa59e6c50da23a/34cc143c-6fb9-4e90-902f-41ab660f449b/21eba50c.png" alt="Fashion Recommendation Engine Architecture" class="architecture-diagram">
+                </div>
+                <p>This system uses Naïve Bayes classification to analyze your body measurements and preferences, providing personalized fashion recommendations tailored to your unique style.</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

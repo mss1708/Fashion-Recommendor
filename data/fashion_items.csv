@@ -1,0 +1,1001 @@
+id,name,Gender,Item,subcategory,Brand,Colour,Material,Fit,Occasion,Style,Sleeve,Length,Keyword,price,rating,body_type,liked
+1,Jacket 1,Female,Outerwear,Jacket,Arket,Yellow,Wool,Fitted,Formal,Bohemian,N/A,N/A,Comfortable,30.46,4.7,Hourglass,0
+2,Evening Dress 2,Female,Dresses,Evening Dress,Mango,White,Leather,Oversized,Formal,Minimalist,N/A,Short,Casual,74.76,4.0,Hourglass,0
+3,Maxi Dress 3,Female,Dresses,Maxi Dress,Arket,Brown,Leather,Oversized,Sport,Sporty,N/A,Medium,Comfortable,131.31,3.8,Hourglass,1
+4,Casual Dress 4,Female,Dresses,Casual Dress,Uniqlo,Pink,Wool,Slim,Formal,Minimalist,N/A,Short,Trendy,121.39,3.8,Pear,0
+5,Cardigan 5,Female,Outerwear,Cardigan,Arket,Pink,Silk,Fitted,Party,Sporty,N/A,N/A,Casual,66.58,4.3,Pear,1
+6,Belt 6,Female,Accessories,Belt,Gap,Grey,Wool,Regular,Formal,Minimalist,N/A,N/A,Elegant,91.13,4.9,Rectangle,1
+7,Scarf 7,Female,Accessories,Scarf,Gap,Purple,Linen,Fitted,Work,Trendy,N/A,N/A,Comfortable,169.17,3.7,Hourglass,1
+8,Sneakers 8,Female,Shoes,Sneakers,Mango,Black,Cotton,Slim,Casual,Minimalist,N/A,N/A,Trendy,20.99,4.6,Apple,1
+9,Casual Dress 9,Female,Dresses,Casual Dress,Uniqlo,Green,Polyester,Regular,Casual,Minimalist,N/A,Long,Casual,132.19,3.7,Hourglass,1
+10,Jewelry 10,Female,Accessories,Jewelry,Mango,Blue,Silk,Loose,Party,Classic,N/A,N/A,Comfortable,41.53,4.4,Apple,1
+11,Scarf 11,Female,Accessories,Scarf,Uniqlo,Purple,Viscose,Regular,Formal,Minimalist,N/A,N/A,Casual,56.31,4.8,Apple,1
+12,Coat 12,Female,Outerwear,Coat,Mango,Pink,Viscose,Fitted,Party,Vintage,N/A,N/A,Trendy,189.71,4.2,Rectangle,0
+13,Trousers 13,Female,Bottoms,Trousers,Mango,Purple,Wool,Oversized,Sport,Minimalist,N/A,Medium,Elegant,117.08,4.6,Hourglass,1
+14,Bag 14,Female,Accessories,Bag,Zara,Purple,Denim,Slim,Sport,Vintage,N/A,N/A,Casual,74.86,3.3,Rectangle,1
+15,Sneakers 15,Female,Shoes,Sneakers,Uniqlo,Brown,Silk,Loose,Casual,Minimalist,N/A,N/A,Casual,31.68,3.5,Hourglass,0
+16,Skirt 16,Female,Bottoms,Skirt,Zara,Green,Cotton,Slim,Party,Classic,N/A,Medium,Elegant,93.99,3.1,Hourglass,1
+17,Evening Dress 17,Female,Dresses,Evening Dress,H&M,Green,Silk,Regular,Sport,Bohemian,N/A,Long,Casual,151.08,3.7,Hourglass,1
+18,Scarf 18,Female,Accessories,Scarf,Arket,Black,Cotton,Oversized,Party,Sporty,N/A,N/A,Trendy,27.34,4.2,Rectangle,0
+19,Skirt 19,Female,Bottoms,Skirt,Arket,Blue,Silk,Oversized,Casual,Classic,N/A,Long,Elegant,170.79,4.4,Apple,0
+20,Belt 20,Female,Accessories,Belt,Uniqlo,Pink,Silk,Regular,Casual,Minimalist,N/A,N/A,Trendy,66.95,5.0,Pear,1
+21,Flats 21,Female,Shoes,Flats,Uniqlo,Pink,Cotton,Slim,Party,Bohemian,N/A,N/A,Trendy,172.4,4.7,Pear,1
+22,Blazer 22,Female,Outerwear,Blazer,Zara,Yellow,Silk,Oversized,Party,Sporty,N/A,N/A,Casual,139.43,3.0,Hourglass,1
+23,Skirt 23,Female,Bottoms,Skirt,Asos,Purple,Silk,Slim,Sport,Classic,N/A,Medium,Casual,52.19,3.7,Hourglass,1
+24,T-shirt 24,Female,Tops,T-shirt,Asos,Blue,Linen,Fitted,Party,Sporty,3/4,N/A,Comfortable,98.19,3.7,Apple,1
+25,Shirt 25,Female,Tops,Shirt,Gap,Blue,Silk,Loose,Casual,Classic,3/4,N/A,Trendy,104.59,3.6,Pear,1
+26,Shirt 26,Female,Tops,Shirt,Asos,Black,Linen,Fitted,Party,Minimalist,Short,N/A,Trendy,73.0,3.8,Rectangle,0
+27,Mini Dress 27,Female,Dresses,Mini Dress,H&M,Purple,Polyester,Regular,Party,Sporty,N/A,Medium,Trendy,140.81,3.7,Rectangle,1
+28,Trousers 28,Female,Bottoms,Trousers,Zara,Yellow,Cotton,Slim,Party,Sporty,N/A,Long,Casual,73.37,3.8,Pear,1
+29,Flats 29,Female,Shoes,Flats,H&M,Pink,Cotton,Oversized,Work,Minimalist,N/A,N/A,Casual,32.77,3.8,Pear,1
+30,Coat 30,Female,Outerwear,Coat,H&M,Pink,Viscose,Loose,Casual,Trendy,N/A,N/A,Comfortable,196.73,4.7,Pear,0
+31,Coat 31,Female,Outerwear,Coat,Cos,Grey,Denim,Oversized,Work,Classic,N/A,N/A,Trendy,158.6,3.4,Apple,1
+32,Bag 32,Female,Accessories,Bag,Asos,Red,Linen,Loose,Sport,Vintage,N/A,N/A,Elegant,112.93,3.6,Apple,1
+33,Mini Dress 33,Female,Dresses,Mini Dress,H&M,Pink,Polyester,Fitted,Formal,Vintage,N/A,Medium,Comfortable,97.1,4.4,Apple,0
+34,Blouse 34,Female,Tops,Blouse,Asos,Grey,Leather,Slim,Work,Vintage,Short,N/A,Trendy,113.01,4.3,Apple,1
+35,Mini Dress 35,Female,Dresses,Mini Dress,H&M,Blue,Wool,Slim,Work,Sporty,N/A,Short,Comfortable,27.33,4.7,Hourglass,0
+36,Trousers 36,Female,Bottoms,Trousers,Asos,Green,Viscose,Oversized,Casual,Sporty,N/A,Medium,Casual,91.73,4.2,Apple,1
+37,Blazer 37,Female,Outerwear,Blazer,H&M,Brown,Denim,Regular,Casual,Vintage,N/A,N/A,Casual,49.33,3.1,Rectangle,1
+38,Cardigan 38,Female,Outerwear,Cardigan,Asos,Red,Leather,Oversized,Formal,Bohemian,N/A,N/A,Trendy,43.13,4.6,Rectangle,1
+39,Casual Dress 39,Female,Dresses,Casual Dress,Zara,Yellow,Polyester,Loose,Sport,Vintage,N/A,Short,Trendy,38.14,3.0,Rectangle,1
+40,Blouse 40,Female,Tops,Blouse,Asos,Brown,Polyester,Regular,Formal,Bohemian,Short,N/A,Comfortable,41.27,4.4,Apple,1
+41,Jacket 41,Female,Outerwear,Jacket,Mango,Purple,Silk,Regular,Work,Classic,N/A,N/A,Trendy,165.23,5.0,Hourglass,0
+42,Shirt 42,Female,Tops,Shirt,Gap,Black,Viscose,Fitted,Casual,Bohemian,Short,N/A,Elegant,182.46,4.0,Hourglass,1
+43,Boots 43,Female,Shoes,Boots,Uniqlo,Black,Silk,Oversized,Work,Classic,N/A,N/A,Comfortable,36.43,3.6,Pear,1
+44,Blazer 44,Female,Outerwear,Blazer,H&M,Green,Wool,Loose,Sport,Classic,N/A,N/A,Trendy,141.05,4.5,Rectangle,1
+45,Sneakers 45,Female,Shoes,Sneakers,H&M,Brown,Viscose,Regular,Work,Bohemian,N/A,N/A,Comfortable,118.26,4.4,Rectangle,0
+46,Trousers 46,Female,Bottoms,Trousers,Gap,Black,Wool,Fitted,Formal,Classic,N/A,Medium,Comfortable,147.12,3.2,Apple,0
+47,Sneakers 47,Female,Shoes,Sneakers,Cos,Red,Cotton,Slim,Work,Minimalist,N/A,N/A,Trendy,87.73,3.2,Apple,1
+48,Evening Dress 48,Female,Dresses,Evening Dress,H&M,Blue,Viscose,Loose,Work,Vintage,N/A,Medium,Trendy,122.87,4.5,Hourglass,0
+49,T-shirt 49,Female,Tops,T-shirt,Uniqlo,Purple,Viscose,Oversized,Casual,Classic,3/4,N/A,Casual,60.25,4.9,Hourglass,1
+50,Sneakers 50,Female,Shoes,Sneakers,Arket,Green,Leather,Fitted,Party,Minimalist,N/A,N/A,Casual,65.54,4.4,Apple,1
+51,T-shirt 51,Female,Tops,T-shirt,Cos,Black,Wool,Loose,Casual,Bohemian,3/4,N/A,Elegant,191.07,4.8,Hourglass,0
+52,Flats 52,Female,Shoes,Flats,H&M,Red,Polyester,Regular,Sport,Trendy,N/A,N/A,Trendy,33.99,4.9,Hourglass,1
+53,T-shirt 53,Female,Tops,T-shirt,Zara,Green,Silk,Fitted,Sport,Vintage,Short,N/A,Elegant,33.72,4.9,Rectangle,1
+54,Blouse 54,Female,Tops,Blouse,H&M,Yellow,Linen,Regular,Party,Vintage,Short,N/A,Comfortable,94.03,4.6,Pear,1
+55,Tank Top 55,Female,Tops,Tank Top,Mango,Brown,Viscose,Slim,Party,Bohemian,Short,N/A,Casual,31.43,3.1,Rectangle,0
+56,Jewelry 56,Female,Accessories,Jewelry,Zara,Green,Viscose,Fitted,Party,Vintage,N/A,N/A,Comfortable,158.42,4.9,Pear,1
+57,Heels 57,Female,Shoes,Heels,Zara,Black,Denim,Fitted,Work,Minimalist,N/A,N/A,Elegant,178.08,4.5,Pear,1
+58,Trousers 58,Female,Bottoms,Trousers,H&M,Grey,Linen,Loose,Party,Trendy,N/A,Short,Elegant,194.24,3.2,Rectangle,1
+59,Sneakers 59,Female,Shoes,Sneakers,Cos,White,Denim,Loose,Sport,Trendy,N/A,N/A,Elegant,129.46,4.3,Rectangle,1
+60,Shorts 60,Female,Bottoms,Shorts,Zara,Grey,Cotton,Oversized,Formal,Bohemian,N/A,Short,Casual,163.36,3.9,Apple,1
+61,Cardigan 61,Female,Outerwear,Cardigan,Asos,Green,Polyester,Fitted,Formal,Vintage,N/A,N/A,Elegant,134.01,3.5,Rectangle,1
+62,Evening Dress 62,Female,Dresses,Evening Dress,Asos,Yellow,Silk,Oversized,Casual,Bohemian,N/A,Long,Comfortable,140.16,3.3,Pear,0
+63,Sneakers 63,Female,Shoes,Sneakers,H&M,Brown,Wool,Fitted,Casual,Vintage,N/A,N/A,Casual,84.08,4.8,Apple,1
+64,Boots 64,Female,Shoes,Boots,Zara,Brown,Cotton,Slim,Party,Vintage,N/A,N/A,Casual,69.84,4.6,Apple,1
+65,Blazer 65,Female,Outerwear,Blazer,Arket,Yellow,Linen,Regular,Sport,Sporty,N/A,N/A,Trendy,149.69,3.1,Rectangle,0
+66,Maxi Dress 66,Female,Dresses,Maxi Dress,Arket,White,Polyester,Loose,Party,Classic,N/A,Long,Casual,52.81,4.1,Apple,0
+67,Shorts 67,Female,Bottoms,Shorts,Zara,Black,Wool,Oversized,Casual,Minimalist,N/A,Medium,Comfortable,136.79,4.0,Hourglass,1
+68,Jeans 68,Female,Bottoms,Jeans,Gap,Blue,Polyester,Slim,Work,Sporty,N/A,Medium,Trendy,122.74,3.7,Apple,1
+69,T-shirt 69,Female,Tops,T-shirt,Mango,Grey,Wool,Oversized,Party,Sporty,Long,N/A,Elegant,51.21,4.8,Rectangle,0
+70,Flats 70,Female,Shoes,Flats,Asos,Grey,Polyester,Oversized,Sport,Bohemian,N/A,N/A,Trendy,20.95,5.0,Pear,0
+71,Evening Dress 71,Female,Dresses,Evening Dress,Zara,White,Viscose,Loose,Formal,Bohemian,N/A,Short,Trendy,56.91,4.9,Hourglass,1
+72,Sweater 72,Female,Tops,Sweater,Zara,Black,Polyester,Fitted,Party,Minimalist,Short,N/A,Comfortable,126.9,3.7,Hourglass,0
+73,Shorts 73,Female,Bottoms,Shorts,H&M,Yellow,Polyester,Oversized,Casual,Vintage,N/A,Short,Casual,41.01,3.9,Pear,1
+74,Scarf 74,Female,Accessories,Scarf,Zara,Green,Linen,Oversized,Sport,Trendy,N/A,N/A,Elegant,187.93,5.0,Pear,0
+75,Casual Dress 75,Female,Dresses,Casual Dress,Asos,Grey,Silk,Fitted,Party,Classic,N/A,Short,Elegant,163.92,4.7,Apple,1
+76,Evening Dress 76,Female,Dresses,Evening Dress,H&M,Red,Cotton,Fitted,Formal,Classic,N/A,Medium,Trendy,101.35,4.4,Hourglass,1
+77,Bag 77,Female,Accessories,Bag,Arket,Black,Cotton,Slim,Casual,Trendy,N/A,N/A,Elegant,31.99,3.5,Rectangle,0
+78,Scarf 78,Female,Accessories,Scarf,Arket,Blue,Leather,Regular,Sport,Vintage,N/A,N/A,Casual,116.02,4.8,Hourglass,1
+79,T-shirt 79,Female,Tops,T-shirt,Mango,Green,Denim,Slim,Sport,Sporty,Long,N/A,Elegant,108.92,4.5,Pear,1
+80,Jacket 80,Female,Outerwear,Jacket,Asos,Red,Leather,Fitted,Work,Vintage,N/A,N/A,Comfortable,93.61,4.5,Rectangle,1
+81,Mini Dress 81,Female,Dresses,Mini Dress,Gap,Brown,Denim,Loose,Work,Minimalist,N/A,Long,Elegant,183.52,4.2,Hourglass,1
+82,Skirt 82,Female,Bottoms,Skirt,Gap,Brown,Wool,Regular,Casual,Classic,N/A,Long,Trendy,176.98,4.9,Hourglass,1
+83,Flats 83,Female,Shoes,Flats,Mango,Yellow,Viscose,Regular,Casual,Minimalist,N/A,N/A,Comfortable,129.21,3.8,Apple,0
+84,Tank Top 84,Female,Tops,Tank Top,Arket,Black,Linen,Fitted,Work,Trendy,Long,N/A,Trendy,42.44,4.8,Rectangle,1
+85,Mini Dress 85,Female,Dresses,Mini Dress,Arket,Green,Viscose,Slim,Work,Classic,N/A,Medium,Trendy,161.8,4.2,Rectangle,1
+86,Blouse 86,Female,Tops,Blouse,Uniqlo,Grey,Polyester,Regular,Party,Trendy,Sleeveless,N/A,Casual,125.67,3.1,Rectangle,0
+87,Sweater 87,Female,Tops,Sweater,Cos,Green,Leather,Slim,Casual,Vintage,Sleeveless,N/A,Comfortable,133.81,3.0,Apple,1
+88,Sweater 88,Female,Tops,Sweater,Zara,Black,Silk,Oversized,Work,Classic,Sleeveless,N/A,Casual,75.79,3.8,Rectangle,0
+89,Evening Dress 89,Female,Dresses,Evening Dress,Asos,Black,Wool,Fitted,Party,Trendy,N/A,Short,Elegant,148.53,4.1,Pear,1
+90,Skirt 90,Female,Bottoms,Skirt,Arket,Red,Cotton,Fitted,Party,Trendy,N/A,Medium,Comfortable,135.92,3.8,Rectangle,1
+91,Leggings 91,Female,Bottoms,Leggings,Asos,Black,Cotton,Loose,Party,Vintage,N/A,Medium,Casual,163.98,3.4,Apple,1
+92,Skirt 92,Female,Bottoms,Skirt,Asos,Yellow,Linen,Loose,Sport,Minimalist,N/A,Short,Elegant,56.9,3.6,Hourglass,0
+93,Jeans 93,Female,Bottoms,Jeans,Arket,Green,Denim,Fitted,Party,Minimalist,N/A,Short,Trendy,146.71,4.8,Apple,1
+94,Trousers 94,Female,Bottoms,Trousers,Uniqlo,Pink,Viscose,Oversized,Sport,Vintage,N/A,Short,Elegant,159.29,3.7,Apple,0
+95,Coat 95,Female,Outerwear,Coat,Cos,Yellow,Cotton,Regular,Party,Sporty,N/A,N/A,Comfortable,163.97,3.9,Rectangle,1
+96,Blouse 96,Female,Tops,Blouse,Mango,Purple,Viscose,Slim,Party,Sporty,3/4,N/A,Elegant,114.62,3.3,Rectangle,1
+97,Belt 97,Female,Accessories,Belt,Asos,Green,Polyester,Oversized,Casual,Sporty,N/A,N/A,Elegant,119.75,4.3,Pear,1
+98,Heels 98,Female,Shoes,Heels,Cos,Green,Denim,Slim,Party,Trendy,N/A,N/A,Trendy,133.96,4.0,Pear,1
+99,Leggings 99,Female,Bottoms,Leggings,Gap,Brown,Linen,Regular,Sport,Sporty,N/A,Long,Casual,34.9,4.2,Pear,0
+100,Mini Dress 100,Female,Dresses,Mini Dress,Uniqlo,Red,Cotton,Loose,Party,Sporty,N/A,Medium,Comfortable,139.46,4.9,Apple,1
+101,Shorts 101,Female,Bottoms,Shorts,Arket,Red,Denim,Loose,Sport,Bohemian,N/A,Short,Elegant,191.94,3.3,Apple,1
+102,Sneakers 102,Female,Shoes,Sneakers,Zara,Yellow,Cotton,Slim,Casual,Vintage,N/A,N/A,Comfortable,127.69,3.9,Rectangle,1
+103,Flats 103,Female,Shoes,Flats,Gap,Blue,Linen,Regular,Sport,Bohemian,N/A,N/A,Casual,36.48,4.8,Apple,1
+104,T-shirt 104,Female,Tops,T-shirt,Arket,Yellow,Denim,Fitted,Casual,Vintage,Long,N/A,Trendy,172.86,3.5,Apple,1
+105,Evening Dress 105,Female,Dresses,Evening Dress,Zara,Brown,Viscose,Regular,Casual,Trendy,N/A,Short,Elegant,184.79,3.1,Apple,1
+106,Mini Dress 106,Female,Dresses,Mini Dress,Asos,White,Denim,Fitted,Formal,Sporty,N/A,Long,Comfortable,77.44,4.7,Apple,1
+107,Mini Dress 107,Female,Dresses,Mini Dress,Gap,White,Denim,Fitted,Party,Trendy,N/A,Long,Comfortable,31.76,3.6,Apple,1
+108,Bag 108,Female,Accessories,Bag,Mango,White,Cotton,Fitted,Formal,Minimalist,N/A,N/A,Elegant,95.15,3.9,Pear,0
+109,Sneakers 109,Female,Shoes,Sneakers,H&M,Blue,Denim,Oversized,Work,Sporty,N/A,N/A,Casual,92.35,4.0,Apple,1
+110,Blazer 110,Female,Outerwear,Blazer,Zara,Brown,Linen,Slim,Sport,Vintage,N/A,N/A,Casual,62.98,3.2,Pear,0
+111,Shorts 111,Female,Bottoms,Shorts,H&M,Green,Cotton,Slim,Work,Sporty,N/A,Long,Casual,39.7,3.8,Hourglass,0
+112,Leggings 112,Female,Bottoms,Leggings,Mango,Green,Denim,Oversized,Party,Sporty,N/A,Short,Elegant,50.07,5.0,Rectangle,1
+113,Boots 113,Female,Shoes,Boots,Cos,Green,Denim,Fitted,Formal,Bohemian,N/A,N/A,Elegant,89.14,3.1,Pear,1
+114,Bag 114,Female,Accessories,Bag,Mango,Grey,Viscose,Slim,Casual,Bohemian,N/A,N/A,Trendy,199.08,3.3,Pear,1
+115,Jeans 115,Female,Bottoms,Jeans,Asos,Blue,Leather,Loose,Work,Vintage,N/A,Long,Casual,126.73,4.2,Pear,1
+116,Maxi Dress 116,Female,Dresses,Maxi Dress,Gap,Purple,Denim,Slim,Formal,Minimalist,N/A,Medium,Casual,79.23,4.9,Rectangle,0
+117,Blazer 117,Female,Outerwear,Blazer,Cos,Yellow,Denim,Fitted,Formal,Trendy,N/A,N/A,Elegant,193.18,3.2,Hourglass,0
+118,Blouse 118,Female,Tops,Blouse,Asos,Blue,Polyester,Loose,Formal,Bohemian,Short,N/A,Casual,152.1,4.0,Hourglass,1
+119,Tank Top 119,Female,Tops,Tank Top,Uniqlo,Purple,Wool,Loose,Work,Classic,Short,N/A,Elegant,39.05,4.4,Hourglass,0
+120,Casual Dress 120,Female,Dresses,Casual Dress,H&M,Purple,Denim,Regular,Formal,Bohemian,N/A,Short,Elegant,183.57,3.0,Pear,1
+121,Flats 121,Female,Shoes,Flats,Arket,White,Leather,Fitted,Party,Classic,N/A,N/A,Casual,133.73,3.5,Hourglass,0
+122,Boots 122,Female,Shoes,Boots,Asos,Grey,Denim,Regular,Casual,Trendy,N/A,N/A,Comfortable,90.59,3.4,Apple,0
+123,Cardigan 123,Female,Outerwear,Cardigan,Asos,Red,Polyester,Oversized,Party,Classic,N/A,N/A,Trendy,32.12,4.2,Apple,0
+124,Evening Dress 124,Female,Dresses,Evening Dress,H&M,Red,Denim,Loose,Sport,Vintage,N/A,Long,Casual,23.98,3.6,Rectangle,1
+125,Evening Dress 125,Female,Dresses,Evening Dress,Arket,Brown,Polyester,Regular,Work,Minimalist,N/A,Short,Comfortable,101.25,3.3,Rectangle,1
+126,Mini Dress 126,Female,Dresses,Mini Dress,Asos,White,Viscose,Oversized,Party,Bohemian,N/A,Long,Casual,193.38,3.1,Apple,1
+127,Boots 127,Female,Shoes,Boots,Gap,Grey,Denim,Slim,Work,Bohemian,N/A,N/A,Comfortable,93.68,4.8,Rectangle,1
+128,Mini Dress 128,Female,Dresses,Mini Dress,Zara,Purple,Leather,Oversized,Formal,Minimalist,N/A,Long,Trendy,48.66,3.4,Apple,1
+129,Evening Dress 129,Female,Dresses,Evening Dress,H&M,Red,Viscose,Loose,Work,Minimalist,N/A,Short,Trendy,185.75,4.2,Pear,1
+130,Belt 130,Female,Accessories,Belt,Arket,Black,Linen,Oversized,Sport,Minimalist,N/A,N/A,Casual,56.09,4.0,Rectangle,1
+131,Sneakers 131,Female,Shoes,Sneakers,H&M,Yellow,Leather,Loose,Work,Classic,N/A,N/A,Trendy,103.63,4.4,Pear,1
+132,Jewelry 132,Female,Accessories,Jewelry,Uniqlo,Purple,Cotton,Oversized,Casual,Bohemian,N/A,N/A,Elegant,154.85,3.3,Hourglass,1
+133,Belt 133,Female,Accessories,Belt,Gap,Red,Cotton,Regular,Formal,Minimalist,N/A,N/A,Casual,113.19,3.2,Apple,0
+134,Flats 134,Female,Shoes,Flats,H&M,Grey,Viscose,Regular,Formal,Sporty,N/A,N/A,Elegant,164.11,3.4,Rectangle,1
+135,Casual Dress 135,Female,Dresses,Casual Dress,Uniqlo,Grey,Cotton,Slim,Casual,Trendy,N/A,Medium,Trendy,164.31,3.7,Rectangle,1
+136,Mini Dress 136,Female,Dresses,Mini Dress,Asos,Red,Linen,Regular,Formal,Bohemian,N/A,Long,Casual,49.52,3.9,Pear,0
+137,Jacket 137,Female,Outerwear,Jacket,Zara,Blue,Polyester,Loose,Sport,Vintage,N/A,N/A,Trendy,176.93,3.9,Hourglass,1
+138,Trousers 138,Female,Bottoms,Trousers,Uniqlo,Grey,Wool,Slim,Party,Bohemian,N/A,Medium,Comfortable,142.44,3.1,Rectangle,0
+139,Jacket 139,Female,Outerwear,Jacket,Cos,Green,Viscose,Regular,Work,Minimalist,N/A,N/A,Casual,82.27,3.7,Hourglass,1
+140,Jeans 140,Female,Bottoms,Jeans,Uniqlo,Purple,Silk,Regular,Work,Trendy,N/A,Medium,Comfortable,182.13,3.8,Pear,1
+141,Leggings 141,Female,Bottoms,Leggings,Gap,Blue,Wool,Regular,Work,Classic,N/A,Long,Elegant,148.85,4.8,Rectangle,1
+142,Belt 142,Female,Accessories,Belt,H&M,Pink,Wool,Fitted,Work,Classic,N/A,N/A,Elegant,37.53,3.8,Pear,1
+143,Sweater 143,Female,Tops,Sweater,H&M,Pink,Linen,Slim,Party,Classic,Short,N/A,Trendy,66.46,4.3,Rectangle,1
+144,Cardigan 144,Female,Outerwear,Cardigan,Gap,Pink,Viscose,Loose,Formal,Bohemian,N/A,N/A,Elegant,50.56,4.0,Pear,1
+145,T-shirt 145,Female,Tops,T-shirt,Mango,Red,Leather,Loose,Sport,Classic,Short,N/A,Trendy,84.67,3.8,Rectangle,1
+146,Flats 146,Female,Shoes,Flats,Mango,Black,Cotton,Oversized,Sport,Sporty,N/A,N/A,Trendy,117.18,3.1,Pear,0
+147,Flats 147,Female,Shoes,Flats,H&M,Black,Viscose,Loose,Work,Vintage,N/A,N/A,Comfortable,76.91,4.0,Pear,1
+148,Jacket 148,Female,Outerwear,Jacket,H&M,Yellow,Denim,Loose,Formal,Classic,N/A,N/A,Elegant,195.16,4.2,Hourglass,1
+149,Shorts 149,Female,Bottoms,Shorts,Cos,Red,Viscose,Fitted,Sport,Trendy,N/A,Medium,Trendy,141.22,4.9,Apple,1
+150,Flats 150,Female,Shoes,Flats,Cos,Green,Viscose,Regular,Casual,Trendy,N/A,N/A,Comfortable,142.98,4.0,Apple,1
+151,Sweater 151,Female,Tops,Sweater,Uniqlo,Yellow,Cotton,Oversized,Casual,Classic,Sleeveless,N/A,Comfortable,138.6,3.8,Apple,1
+152,Jewelry 152,Female,Accessories,Jewelry,H&M,White,Leather,Slim,Casual,Classic,N/A,N/A,Casual,176.74,4.6,Apple,0
+153,Mini Dress 153,Female,Dresses,Mini Dress,H&M,Grey,Linen,Oversized,Party,Sporty,N/A,Medium,Elegant,178.02,3.6,Apple,1
+154,Belt 154,Female,Accessories,Belt,Arket,Purple,Wool,Slim,Sport,Trendy,N/A,N/A,Comfortable,121.42,3.8,Apple,1
+155,T-shirt 155,Female,Tops,T-shirt,Uniqlo,Grey,Polyester,Loose,Party,Sporty,Long,N/A,Elegant,156.68,4.0,Apple,1
+156,Shorts 156,Female,Bottoms,Shorts,Mango,Brown,Cotton,Oversized,Work,Trendy,N/A,Short,Comfortable,116.05,4.2,Hourglass,1
+157,Belt 157,Female,Accessories,Belt,Gap,Green,Viscose,Loose,Work,Minimalist,N/A,N/A,Comfortable,63.83,4.9,Rectangle,0
+158,Heels 158,Female,Shoes,Heels,Uniqlo,White,Linen,Fitted,Sport,Vintage,N/A,N/A,Trendy,140.62,4.9,Hourglass,1
+159,Shorts 159,Female,Bottoms,Shorts,Cos,White,Polyester,Slim,Work,Minimalist,N/A,Medium,Casual,114.05,3.2,Hourglass,0
+160,Boots 160,Female,Shoes,Boots,Arket,Yellow,Cotton,Regular,Work,Trendy,N/A,N/A,Trendy,193.33,4.0,Rectangle,1
+161,Cardigan 161,Female,Outerwear,Cardigan,Mango,Brown,Viscose,Loose,Work,Sporty,N/A,N/A,Elegant,112.73,4.2,Pear,0
+162,Trousers 162,Female,Bottoms,Trousers,Zara,Brown,Leather,Slim,Formal,Bohemian,N/A,Short,Trendy,69.47,4.6,Hourglass,1
+163,Blouse 163,Female,Tops,Blouse,Uniqlo,Red,Polyester,Slim,Formal,Vintage,Sleeveless,N/A,Casual,152.64,4.7,Rectangle,1
+164,Jewelry 164,Female,Accessories,Jewelry,Mango,Blue,Silk,Loose,Formal,Classic,N/A,N/A,Elegant,133.76,3.1,Apple,1
+165,Maxi Dress 165,Female,Dresses,Maxi Dress,Mango,White,Denim,Regular,Work,Classic,N/A,Short,Comfortable,198.43,3.3,Rectangle,1
+166,Belt 166,Female,Accessories,Belt,Asos,Pink,Wool,Oversized,Work,Classic,N/A,N/A,Trendy,54.54,3.6,Rectangle,1
+167,Jacket 167,Female,Outerwear,Jacket,Zara,White,Silk,Fitted,Sport,Bohemian,N/A,N/A,Trendy,117.2,4.8,Pear,1
+168,Jacket 168,Female,Outerwear,Jacket,H&M,Blue,Linen,Regular,Sport,Trendy,N/A,N/A,Elegant,120.4,4.5,Pear,1
+169,Jewelry 169,Female,Accessories,Jewelry,H&M,Red,Wool,Fitted,Work,Classic,N/A,N/A,Comfortable,116.45,3.2,Apple,1
+170,Jacket 170,Female,Outerwear,Jacket,Asos,Yellow,Silk,Loose,Work,Minimalist,N/A,N/A,Comfortable,47.43,5.0,Hourglass,1
+171,T-shirt 171,Female,Tops,T-shirt,Cos,Green,Silk,Regular,Casual,Vintage,3/4,N/A,Trendy,160.77,4.4,Pear,0
+172,Leggings 172,Female,Bottoms,Leggings,H&M,Purple,Wool,Regular,Party,Classic,N/A,Short,Casual,74.99,3.8,Rectangle,1
+173,Skirt 173,Female,Bottoms,Skirt,Cos,Grey,Silk,Fitted,Sport,Trendy,N/A,Long,Casual,40.95,4.6,Rectangle,1
+174,Skirt 174,Female,Bottoms,Skirt,Asos,Pink,Silk,Slim,Work,Bohemian,N/A,Medium,Comfortable,145.09,3.7,Hourglass,1
+175,Jeans 175,Female,Bottoms,Jeans,H&M,Purple,Wool,Slim,Sport,Sporty,N/A,Short,Elegant,181.69,4.7,Hourglass,1
+176,T-shirt 176,Female,Tops,T-shirt,Mango,Green,Polyester,Fitted,Formal,Minimalist,Short,N/A,Comfortable,193.36,4.1,Hourglass,0
+177,Jacket 177,Female,Outerwear,Jacket,Arket,Red,Polyester,Fitted,Sport,Sporty,N/A,N/A,Trendy,58.89,4.2,Hourglass,1
+178,Casual Dress 178,Female,Dresses,Casual Dress,Uniqlo,White,Polyester,Slim,Formal,Sporty,N/A,Long,Elegant,30.4,4.4,Apple,1
+179,Tank Top 179,Female,Tops,Tank Top,Mango,Purple,Silk,Loose,Sport,Classic,3/4,N/A,Trendy,199.41,4.6,Rectangle,0
+180,Flats 180,Female,Shoes,Flats,Gap,Grey,Viscose,Regular,Work,Minimalist,N/A,N/A,Comfortable,100.96,3.4,Rectangle,1
+181,Belt 181,Female,Accessories,Belt,Arket,Green,Wool,Fitted,Formal,Sporty,N/A,N/A,Comfortable,95.34,4.6,Apple,1
+182,Leggings 182,Female,Bottoms,Leggings,Zara,Green,Polyester,Regular,Work,Vintage,N/A,Short,Elegant,31.63,3.1,Apple,0
+183,Blazer 183,Female,Outerwear,Blazer,Arket,Green,Silk,Fitted,Formal,Sporty,N/A,N/A,Trendy,175.64,3.5,Pear,1
+184,Shirt 184,Female,Tops,Shirt,Gap,Grey,Polyester,Fitted,Formal,Vintage,Short,N/A,Casual,38.39,4.3,Apple,1
+185,Cardigan 185,Female,Outerwear,Cardigan,Mango,Black,Polyester,Regular,Formal,Minimalist,N/A,N/A,Trendy,103.07,4.3,Pear,1
+186,Jewelry 186,Female,Accessories,Jewelry,Zara,Black,Silk,Fitted,Party,Vintage,N/A,N/A,Trendy,197.89,3.9,Hourglass,0
+187,Tank Top 187,Female,Tops,Tank Top,Zara,Blue,Leather,Loose,Casual,Vintage,3/4,N/A,Casual,89.77,3.9,Hourglass,1
+188,Maxi Dress 188,Female,Dresses,Maxi Dress,Uniqlo,Blue,Denim,Regular,Work,Vintage,N/A,Medium,Elegant,157.59,3.5,Pear,0
+189,Jacket 189,Female,Outerwear,Jacket,Arket,Yellow,Leather,Slim,Casual,Trendy,N/A,N/A,Comfortable,57.02,3.2,Pear,0
+190,T-shirt 190,Female,Tops,T-shirt,Zara,Brown,Viscose,Regular,Formal,Vintage,3/4,N/A,Trendy,105.38,3.2,Apple,1
+191,Coat 191,Female,Outerwear,Coat,Uniqlo,Brown,Viscose,Slim,Formal,Classic,N/A,N/A,Casual,87.68,4.1,Pear,1
+192,Jewelry 192,Female,Accessories,Jewelry,Cos,Red,Wool,Oversized,Party,Sporty,N/A,N/A,Casual,136.25,3.6,Hourglass,1
+193,Sweater 193,Female,Tops,Sweater,Zara,White,Wool,Fitted,Work,Sporty,3/4,N/A,Elegant,151.13,4.6,Hourglass,0
+194,Belt 194,Female,Accessories,Belt,Uniqlo,Purple,Linen,Oversized,Work,Vintage,N/A,N/A,Elegant,39.43,4.4,Hourglass,1
+195,Maxi Dress 195,Female,Dresses,Maxi Dress,Asos,Grey,Denim,Fitted,Work,Classic,N/A,Long,Comfortable,39.07,3.3,Pear,1
+196,Shirt 196,Female,Tops,Shirt,Arket,Yellow,Polyester,Regular,Casual,Minimalist,Short,N/A,Comfortable,198.53,3.2,Hourglass,1
+197,Skirt 197,Female,Bottoms,Skirt,Zara,Brown,Wool,Loose,Party,Trendy,N/A,Short,Trendy,161.08,4.1,Pear,1
+198,Shorts 198,Female,Bottoms,Shorts,Zara,Purple,Polyester,Fitted,Casual,Minimalist,N/A,Long,Trendy,46.8,3.6,Hourglass,1
+199,Shorts 199,Female,Bottoms,Shorts,Arket,Red,Silk,Regular,Party,Trendy,N/A,Short,Elegant,94.27,4.4,Apple,0
+200,Jewelry 200,Female,Accessories,Jewelry,Gap,Purple,Wool,Oversized,Casual,Minimalist,N/A,N/A,Casual,135.62,3.1,Hourglass,0
+201,Cardigan 201,Female,Outerwear,Cardigan,Asos,Yellow,Polyester,Regular,Party,Minimalist,N/A,N/A,Trendy,77.98,4.3,Rectangle,0
+202,Flats 202,Female,Shoes,Flats,Cos,Brown,Linen,Fitted,Sport,Bohemian,N/A,N/A,Trendy,87.22,3.2,Apple,1
+203,Shorts 203,Female,Bottoms,Shorts,Zara,Purple,Silk,Fitted,Casual,Classic,N/A,Medium,Trendy,109.31,3.4,Rectangle,1
+204,Jewelry 204,Female,Accessories,Jewelry,Uniqlo,Pink,Cotton,Regular,Work,Classic,N/A,N/A,Trendy,85.2,3.7,Apple,1
+205,Belt 205,Female,Accessories,Belt,Cos,Grey,Cotton,Loose,Work,Bohemian,N/A,N/A,Casual,30.1,4.7,Pear,1
+206,Flats 206,Female,Shoes,Flats,Mango,Red,Cotton,Fitted,Formal,Vintage,N/A,N/A,Trendy,44.03,3.2,Rectangle,1
+207,Casual Dress 207,Female,Dresses,Casual Dress,Asos,Purple,Silk,Slim,Sport,Minimalist,N/A,Short,Comfortable,186.07,3.9,Apple,0
+208,Coat 208,Female,Outerwear,Coat,Cos,Grey,Silk,Loose,Sport,Sporty,N/A,N/A,Trendy,195.47,3.7,Rectangle,1
+209,Heels 209,Female,Shoes,Heels,Gap,Purple,Wool,Oversized,Party,Minimalist,N/A,N/A,Elegant,183.16,3.3,Hourglass,1
+210,Maxi Dress 210,Female,Dresses,Maxi Dress,Cos,White,Leather,Loose,Sport,Vintage,N/A,Medium,Elegant,95.38,3.5,Apple,1
+211,Heels 211,Female,Shoes,Heels,Mango,Blue,Viscose,Regular,Work,Classic,N/A,N/A,Comfortable,75.57,4.9,Hourglass,1
+212,T-shirt 212,Female,Tops,T-shirt,H&M,Green,Silk,Regular,Casual,Sporty,Sleeveless,N/A,Casual,114.21,3.2,Pear,1
+213,Casual Dress 213,Female,Dresses,Casual Dress,Arket,Grey,Cotton,Slim,Formal,Sporty,N/A,Medium,Elegant,172.45,3.9,Apple,1
+214,Blouse 214,Female,Tops,Blouse,H&M,White,Leather,Loose,Work,Sporty,3/4,N/A,Trendy,161.65,3.2,Rectangle,1
+215,Maxi Dress 215,Female,Dresses,Maxi Dress,Zara,Pink,Wool,Oversized,Formal,Minimalist,N/A,Medium,Trendy,113.49,3.4,Apple,1
+216,Cardigan 216,Female,Outerwear,Cardigan,Cos,Purple,Leather,Regular,Sport,Trendy,N/A,N/A,Casual,24.89,3.1,Pear,1
+217,Jacket 217,Female,Outerwear,Jacket,H&M,Red,Denim,Oversized,Casual,Bohemian,N/A,N/A,Elegant,36.81,3.9,Rectangle,0
+218,Shorts 218,Female,Bottoms,Shorts,Gap,Purple,Silk,Fitted,Work,Classic,N/A,Long,Comfortable,184.72,4.1,Pear,1
+219,Jewelry 219,Female,Accessories,Jewelry,H&M,Pink,Leather,Loose,Work,Bohemian,N/A,N/A,Comfortable,69.84,5.0,Apple,1
+220,Flats 220,Female,Shoes,Flats,Gap,Green,Silk,Loose,Casual,Minimalist,N/A,N/A,Comfortable,110.94,4.9,Rectangle,1
+221,Sneakers 221,Female,Shoes,Sneakers,Cos,White,Silk,Oversized,Formal,Bohemian,N/A,N/A,Comfortable,43.37,4.4,Rectangle,1
+222,Sweater 222,Female,Tops,Sweater,H&M,Brown,Linen,Fitted,Party,Vintage,3/4,N/A,Casual,73.37,4.8,Pear,1
+223,Jacket 223,Female,Outerwear,Jacket,Uniqlo,White,Viscose,Oversized,Sport,Classic,N/A,N/A,Casual,65.78,4.6,Hourglass,1
+224,Leggings 224,Female,Bottoms,Leggings,Gap,Yellow,Polyester,Slim,Work,Bohemian,N/A,Medium,Casual,153.14,3.4,Rectangle,1
+225,Bag 225,Female,Accessories,Bag,Mango,Blue,Cotton,Oversized,Work,Trendy,N/A,N/A,Elegant,76.69,3.0,Rectangle,0
+226,Sweater 226,Female,Tops,Sweater,Gap,Black,Leather,Loose,Sport,Trendy,Short,N/A,Comfortable,74.96,3.4,Rectangle,1
+227,Heels 227,Female,Shoes,Heels,Gap,Red,Silk,Slim,Casual,Bohemian,N/A,N/A,Trendy,139.7,3.5,Apple,1
+228,Maxi Dress 228,Female,Dresses,Maxi Dress,Uniqlo,White,Leather,Oversized,Work,Sporty,N/A,Long,Comfortable,195.82,3.2,Hourglass,0
+229,Belt 229,Female,Accessories,Belt,Cos,Pink,Linen,Slim,Party,Sporty,N/A,N/A,Comfortable,168.69,4.4,Hourglass,0
+230,Scarf 230,Female,Accessories,Scarf,Zara,Pink,Cotton,Oversized,Party,Minimalist,N/A,N/A,Elegant,59.32,3.2,Hourglass,0
+231,Bag 231,Female,Accessories,Bag,Asos,Black,Leather,Oversized,Casual,Sporty,N/A,N/A,Comfortable,33.36,3.5,Pear,1
+232,Blazer 232,Female,Outerwear,Blazer,Gap,Yellow,Polyester,Slim,Work,Sporty,N/A,N/A,Elegant,180.61,3.4,Rectangle,1
+233,Bag 233,Female,Accessories,Bag,Asos,Blue,Denim,Regular,Work,Vintage,N/A,N/A,Casual,65.42,3.4,Hourglass,0
+234,Sneakers 234,Female,Shoes,Sneakers,Mango,Purple,Silk,Loose,Casual,Trendy,N/A,N/A,Trendy,192.05,3.1,Rectangle,1
+235,Coat 235,Female,Outerwear,Coat,Gap,Purple,Denim,Regular,Sport,Vintage,N/A,N/A,Elegant,129.28,4.3,Hourglass,1
+236,Mini Dress 236,Female,Dresses,Mini Dress,Arket,Pink,Silk,Oversized,Sport,Sporty,N/A,Short,Comfortable,137.4,4.9,Pear,1
+237,T-shirt 237,Female,Tops,T-shirt,Asos,Pink,Linen,Slim,Formal,Classic,Short,N/A,Trendy,128.73,4.8,Rectangle,0
+238,T-shirt 238,Female,Tops,T-shirt,Mango,Black,Denim,Loose,Work,Minimalist,3/4,N/A,Casual,112.98,3.0,Pear,0
+239,Mini Dress 239,Female,Dresses,Mini Dress,Gap,Black,Polyester,Fitted,Work,Classic,N/A,Medium,Elegant,72.83,4.9,Apple,1
+240,T-shirt 240,Female,Tops,T-shirt,Zara,Yellow,Wool,Loose,Party,Classic,Sleeveless,N/A,Casual,141.58,3.1,Rectangle,0
+241,Bag 241,Female,Accessories,Bag,Zara,Yellow,Silk,Loose,Sport,Vintage,N/A,N/A,Casual,66.47,4.3,Apple,1
+242,Coat 242,Female,Outerwear,Coat,Mango,Yellow,Cotton,Loose,Work,Classic,N/A,N/A,Comfortable,176.89,3.5,Hourglass,1
+243,Coat 243,Female,Outerwear,Coat,Mango,Blue,Viscose,Oversized,Sport,Classic,N/A,N/A,Casual,92.76,3.6,Apple,1
+244,Sneakers 244,Female,Shoes,Sneakers,H&M,White,Denim,Loose,Work,Trendy,N/A,N/A,Elegant,134.5,4.8,Apple,0
+245,Mini Dress 245,Female,Dresses,Mini Dress,Cos,Green,Polyester,Fitted,Party,Sporty,N/A,Medium,Casual,145.08,4.1,Rectangle,1
+246,Boots 246,Female,Shoes,Boots,H&M,Green,Wool,Slim,Casual,Classic,N/A,N/A,Elegant,172.21,4.4,Pear,1
+247,Boots 247,Female,Shoes,Boots,Zara,Green,Linen,Regular,Sport,Minimalist,N/A,N/A,Elegant,89.16,3.9,Hourglass,1
+248,Mini Dress 248,Female,Dresses,Mini Dress,Asos,Brown,Denim,Slim,Sport,Minimalist,N/A,Short,Trendy,87.42,3.3,Apple,1
+249,Flats 249,Female,Shoes,Flats,Zara,Black,Viscose,Oversized,Party,Vintage,N/A,N/A,Elegant,136.25,4.3,Rectangle,1
+250,Evening Dress 250,Female,Dresses,Evening Dress,Uniqlo,Black,Cotton,Fitted,Formal,Minimalist,N/A,Medium,Casual,38.95,3.3,Pear,1
+251,Maxi Dress 251,Female,Dresses,Maxi Dress,Uniqlo,Red,Polyester,Loose,Party,Bohemian,N/A,Medium,Comfortable,24.2,4.5,Rectangle,1
+252,Leggings 252,Female,Bottoms,Leggings,H&M,Green,Polyester,Oversized,Work,Bohemian,N/A,Long,Elegant,128.53,4.7,Apple,0
+253,Maxi Dress 253,Female,Dresses,Maxi Dress,Cos,Red,Cotton,Fitted,Sport,Vintage,N/A,Short,Casual,119.67,4.1,Pear,0
+254,Maxi Dress 254,Female,Dresses,Maxi Dress,H&M,White,Leather,Fitted,Party,Trendy,N/A,Short,Casual,81.64,3.5,Hourglass,1
+255,Blazer 255,Female,Outerwear,Blazer,Zara,Yellow,Wool,Loose,Work,Trendy,N/A,N/A,Comfortable,57.32,4.6,Rectangle,1
+256,Bag 256,Female,Accessories,Bag,Asos,Brown,Denim,Fitted,Work,Minimalist,N/A,N/A,Casual,105.6,4.1,Rectangle,0
+257,Casual Dress 257,Female,Dresses,Casual Dress,H&M,Grey,Wool,Oversized,Work,Sporty,N/A,Long,Comfortable,42.47,4.6,Hourglass,1
+258,Shorts 258,Female,Bottoms,Shorts,Cos,Black,Denim,Loose,Formal,Minimalist,N/A,Medium,Comfortable,74.44,4.0,Rectangle,0
+259,Maxi Dress 259,Female,Dresses,Maxi Dress,Asos,Purple,Denim,Regular,Casual,Bohemian,N/A,Short,Elegant,102.08,3.9,Rectangle,1
+260,Blazer 260,Female,Outerwear,Blazer,Mango,Blue,Leather,Slim,Sport,Vintage,N/A,N/A,Casual,135.24,3.6,Hourglass,0
+261,Scarf 261,Female,Accessories,Scarf,Uniqlo,Green,Wool,Fitted,Formal,Sporty,N/A,N/A,Casual,25.5,4.7,Pear,0
+262,Bag 262,Female,Accessories,Bag,Asos,White,Cotton,Loose,Casual,Sporty,N/A,N/A,Comfortable,198.3,3.4,Pear,1
+263,Scarf 263,Female,Accessories,Scarf,Uniqlo,Black,Silk,Slim,Work,Classic,N/A,N/A,Comfortable,45.71,4.5,Apple,1
+264,T-shirt 264,Female,Tops,T-shirt,Gap,Blue,Polyester,Slim,Formal,Sporty,Long,N/A,Trendy,143.73,3.0,Rectangle,1
+265,Evening Dress 265,Female,Dresses,Evening Dress,Gap,White,Wool,Fitted,Party,Bohemian,N/A,Medium,Trendy,142.71,3.2,Pear,1
+266,Jewelry 266,Female,Accessories,Jewelry,H&M,White,Polyester,Fitted,Sport,Trendy,N/A,N/A,Comfortable,92.24,3.6,Hourglass,1
+267,Evening Dress 267,Female,Dresses,Evening Dress,Mango,Pink,Wool,Slim,Casual,Classic,N/A,Medium,Casual,26.06,3.4,Rectangle,1
+268,Scarf 268,Female,Accessories,Scarf,Zara,Pink,Viscose,Regular,Formal,Minimalist,N/A,N/A,Trendy,119.84,4.3,Pear,0
+269,Coat 269,Female,Outerwear,Coat,Gap,Green,Leather,Oversized,Work,Bohemian,N/A,N/A,Comfortable,149.72,3.8,Rectangle,0
+270,Trousers 270,Female,Bottoms,Trousers,Arket,Purple,Silk,Slim,Casual,Classic,N/A,Medium,Casual,28.43,3.6,Pear,1
+271,Jeans 271,Female,Bottoms,Jeans,Cos,Green,Silk,Slim,Work,Minimalist,N/A,Long,Casual,84.84,3.5,Rectangle,1
+272,Cardigan 272,Female,Outerwear,Cardigan,H&M,Blue,Wool,Loose,Casual,Sporty,N/A,N/A,Trendy,188.54,4.4,Apple,1
+273,Leggings 273,Female,Bottoms,Leggings,Zara,Purple,Leather,Regular,Work,Vintage,N/A,Long,Casual,52.91,3.6,Rectangle,1
+274,T-shirt 274,Female,Tops,T-shirt,Mango,Red,Denim,Loose,Sport,Vintage,Long,N/A,Casual,84.81,4.9,Hourglass,1
+275,Maxi Dress 275,Female,Dresses,Maxi Dress,Asos,White,Leather,Loose,Sport,Classic,N/A,Long,Casual,53.48,4.1,Hourglass,1
+276,T-shirt 276,Female,Tops,T-shirt,Cos,Grey,Leather,Slim,Sport,Vintage,Sleeveless,N/A,Casual,26.47,3.8,Hourglass,1
+277,Skirt 277,Female,Bottoms,Skirt,Gap,Grey,Silk,Oversized,Work,Minimalist,N/A,Medium,Elegant,124.25,3.2,Rectangle,1
+278,T-shirt 278,Female,Tops,T-shirt,Cos,Grey,Polyester,Fitted,Sport,Vintage,Long,N/A,Elegant,63.54,4.8,Pear,0
+279,Coat 279,Female,Outerwear,Coat,H&M,Blue,Cotton,Loose,Casual,Minimalist,N/A,N/A,Elegant,68.0,4.4,Apple,1
+280,Coat 280,Female,Outerwear,Coat,Cos,Black,Silk,Oversized,Casual,Minimalist,N/A,N/A,Elegant,174.28,4.2,Pear,1
+281,Bag 281,Female,Accessories,Bag,H&M,Green,Linen,Fitted,Casual,Classic,N/A,N/A,Comfortable,113.23,3.7,Pear,1
+282,Casual Dress 282,Female,Dresses,Casual Dress,Gap,Pink,Silk,Loose,Casual,Bohemian,N/A,Short,Comfortable,160.47,3.9,Pear,0
+283,Casual Dress 283,Female,Dresses,Casual Dress,Zara,White,Polyester,Oversized,Work,Minimalist,N/A,Long,Trendy,30.41,4.9,Apple,0
+284,Coat 284,Female,Outerwear,Coat,Uniqlo,Grey,Cotton,Slim,Party,Trendy,N/A,N/A,Trendy,131.55,4.8,Apple,1
+285,Boots 285,Female,Shoes,Boots,Uniqlo,Green,Leather,Oversized,Sport,Bohemian,N/A,N/A,Comfortable,165.77,4.9,Pear,0
+286,Jacket 286,Female,Outerwear,Jacket,Arket,Purple,Linen,Regular,Formal,Classic,N/A,N/A,Elegant,21.41,4.3,Rectangle,0
+287,Blouse 287,Female,Tops,Blouse,Cos,White,Viscose,Fitted,Formal,Vintage,Long,N/A,Casual,131.76,4.9,Pear,1
+288,Leggings 288,Female,Bottoms,Leggings,Arket,Blue,Linen,Fitted,Sport,Vintage,N/A,Long,Trendy,171.86,5.0,Apple,1
+289,Cardigan 289,Female,Outerwear,Cardigan,Cos,Purple,Leather,Oversized,Party,Minimalist,N/A,N/A,Trendy,93.2,4.9,Pear,1
+290,Casual Dress 290,Female,Dresses,Casual Dress,Zara,White,Denim,Regular,Formal,Sporty,N/A,Long,Casual,183.42,4.9,Rectangle,1
+291,Trousers 291,Female,Bottoms,Trousers,Arket,Yellow,Wool,Regular,Sport,Sporty,N/A,Short,Comfortable,139.99,3.3,Hourglass,1
+292,Heels 292,Female,Shoes,Heels,Gap,Purple,Wool,Regular,Sport,Vintage,N/A,N/A,Trendy,186.71,3.5,Rectangle,0
+293,Shorts 293,Female,Bottoms,Shorts,Asos,White,Viscose,Loose,Work,Bohemian,N/A,Short,Casual,106.56,4.3,Pear,1
+294,Jewelry 294,Female,Accessories,Jewelry,Arket,White,Denim,Slim,Casual,Vintage,N/A,N/A,Comfortable,86.91,3.8,Apple,0
+295,Casual Dress 295,Female,Dresses,Casual Dress,Arket,Brown,Linen,Slim,Formal,Vintage,N/A,Short,Trendy,123.29,3.8,Apple,0
+296,Trousers 296,Female,Bottoms,Trousers,Mango,Red,Silk,Regular,Party,Bohemian,N/A,Short,Casual,61.16,4.9,Pear,1
+297,Sneakers 297,Female,Shoes,Sneakers,Mango,Red,Wool,Loose,Party,Vintage,N/A,N/A,Comfortable,78.74,4.7,Apple,1
+298,Leggings 298,Female,Bottoms,Leggings,Mango,Red,Viscose,Regular,Sport,Trendy,N/A,Short,Casual,65.96,3.6,Hourglass,1
+299,Coat 299,Female,Outerwear,Coat,Zara,Red,Polyester,Loose,Work,Classic,N/A,N/A,Comfortable,37.11,4.7,Rectangle,1
+300,Leggings 300,Female,Bottoms,Leggings,Asos,Yellow,Polyester,Oversized,Party,Trendy,N/A,Short,Casual,117.04,3.6,Rectangle,1
+301,Bag 301,Female,Accessories,Bag,Cos,Purple,Cotton,Fitted,Casual,Minimalist,N/A,N/A,Elegant,85.19,4.4,Hourglass,0
+302,Bag 302,Female,Accessories,Bag,Mango,Red,Denim,Loose,Sport,Minimalist,N/A,N/A,Trendy,60.37,4.3,Rectangle,1
+303,Boots 303,Female,Shoes,Boots,H&M,White,Linen,Fitted,Casual,Bohemian,N/A,N/A,Comfortable,52.69,3.7,Rectangle,1
+304,Blazer 304,Female,Outerwear,Blazer,Asos,Yellow,Linen,Fitted,Work,Classic,N/A,N/A,Trendy,34.12,4.1,Pear,0
+305,Jeans 305,Female,Bottoms,Jeans,Zara,Brown,Linen,Slim,Casual,Minimalist,N/A,Long,Casual,43.39,4.1,Apple,1
+306,Tank Top 306,Female,Tops,Tank Top,Gap,Black,Cotton,Regular,Party,Sporty,Short,N/A,Comfortable,145.03,4.5,Pear,1
+307,Skirt 307,Female,Bottoms,Skirt,Zara,Purple,Wool,Oversized,Sport,Vintage,N/A,Long,Casual,146.21,4.5,Rectangle,1
+308,T-shirt 308,Female,Tops,T-shirt,Uniqlo,Brown,Viscose,Oversized,Sport,Trendy,Short,N/A,Comfortable,160.79,3.2,Pear,1
+309,Belt 309,Female,Accessories,Belt,Mango,Pink,Silk,Loose,Work,Bohemian,N/A,N/A,Elegant,118.36,4.9,Rectangle,1
+310,Boots 310,Female,Shoes,Boots,Asos,Grey,Leather,Fitted,Party,Bohemian,N/A,N/A,Trendy,60.81,4.8,Apple,0
+311,Cardigan 311,Female,Outerwear,Cardigan,Arket,White,Leather,Loose,Casual,Vintage,N/A,N/A,Trendy,65.08,4.2,Rectangle,1
+312,Maxi Dress 312,Female,Dresses,Maxi Dress,H&M,Red,Leather,Oversized,Casual,Classic,N/A,Medium,Casual,75.22,3.7,Apple,1
+313,Sneakers 313,Female,Shoes,Sneakers,Gap,Green,Linen,Loose,Casual,Sporty,N/A,N/A,Elegant,97.9,4.4,Apple,0
+314,Scarf 314,Female,Accessories,Scarf,Arket,Red,Cotton,Fitted,Sport,Sporty,N/A,N/A,Comfortable,133.81,3.4,Rectangle,1
+315,Flats 315,Female,Shoes,Flats,Gap,Yellow,Polyester,Regular,Casual,Classic,N/A,N/A,Trendy,32.15,4.0,Apple,0
+316,Leggings 316,Female,Bottoms,Leggings,Gap,Purple,Wool,Regular,Formal,Minimalist,N/A,Short,Casual,82.37,3.8,Rectangle,1
+317,Jeans 317,Female,Bottoms,Jeans,Uniqlo,White,Silk,Regular,Formal,Bohemian,N/A,Long,Comfortable,50.98,4.9,Hourglass,0
+318,Jewelry 318,Female,Accessories,Jewelry,Gap,Blue,Silk,Loose,Formal,Sporty,N/A,N/A,Casual,22.72,4.9,Rectangle,1
+319,T-shirt 319,Female,Tops,T-shirt,Asos,Grey,Cotton,Loose,Sport,Bohemian,3/4,N/A,Elegant,175.9,4.9,Pear,1
+320,Boots 320,Female,Shoes,Boots,Uniqlo,Grey,Denim,Fitted,Party,Sporty,N/A,N/A,Trendy,146.21,4.4,Hourglass,1
+321,Flats 321,Female,Shoes,Flats,Arket,Black,Cotton,Oversized,Party,Classic,N/A,N/A,Elegant,91.83,4.7,Pear,1
+322,Jewelry 322,Female,Accessories,Jewelry,Cos,Black,Polyester,Regular,Party,Sporty,N/A,N/A,Elegant,36.67,4.5,Rectangle,1
+323,Jacket 323,Female,Outerwear,Jacket,Uniqlo,Purple,Denim,Regular,Party,Minimalist,N/A,N/A,Casual,118.44,4.3,Pear,1
+324,Shirt 324,Female,Tops,Shirt,Arket,Red,Viscose,Slim,Casual,Sporty,Short,N/A,Comfortable,64.56,3.1,Apple,1
+325,Belt 325,Female,Accessories,Belt,Zara,White,Linen,Regular,Formal,Sporty,N/A,N/A,Comfortable,168.14,4.9,Apple,1
+326,Evening Dress 326,Female,Dresses,Evening Dress,Cos,Black,Viscose,Loose,Party,Sporty,N/A,Medium,Casual,185.74,4.2,Apple,1
+327,Cardigan 327,Female,Outerwear,Cardigan,Zara,Grey,Wool,Slim,Formal,Bohemian,N/A,N/A,Casual,94.04,4.7,Rectangle,1
+328,Shorts 328,Female,Bottoms,Shorts,H&M,Green,Viscose,Oversized,Formal,Trendy,N/A,Long,Elegant,161.32,4.2,Apple,1
+329,Boots 329,Female,Shoes,Boots,Cos,Yellow,Silk,Oversized,Casual,Bohemian,N/A,N/A,Elegant,22.07,3.8,Pear,0
+330,Sneakers 330,Female,Shoes,Sneakers,Zara,Brown,Silk,Fitted,Formal,Bohemian,N/A,N/A,Casual,168.77,3.9,Hourglass,0
+331,Cardigan 331,Female,Outerwear,Cardigan,Gap,Yellow,Polyester,Slim,Work,Vintage,N/A,N/A,Comfortable,33.79,4.7,Apple,1
+332,Flats 332,Female,Shoes,Flats,Cos,Brown,Cotton,Regular,Formal,Classic,N/A,N/A,Casual,38.46,3.8,Rectangle,1
+333,Bag 333,Female,Accessories,Bag,Cos,Green,Polyester,Slim,Sport,Bohemian,N/A,N/A,Elegant,99.06,4.2,Apple,1
+334,Flats 334,Female,Shoes,Flats,Cos,Red,Viscose,Fitted,Casual,Vintage,N/A,N/A,Elegant,115.74,4.6,Pear,0
+335,T-shirt 335,Female,Tops,T-shirt,Cos,Brown,Denim,Regular,Formal,Minimalist,Sleeveless,N/A,Trendy,41.31,3.4,Rectangle,0
+336,Scarf 336,Female,Accessories,Scarf,Uniqlo,Grey,Viscose,Oversized,Party,Vintage,N/A,N/A,Casual,94.84,3.9,Rectangle,1
+337,Jeans 337,Female,Bottoms,Jeans,Mango,White,Polyester,Loose,Work,Sporty,N/A,Short,Elegant,23.99,4.9,Hourglass,1
+338,Sneakers 338,Female,Shoes,Sneakers,Arket,Yellow,Polyester,Slim,Work,Vintage,N/A,N/A,Elegant,181.22,3.4,Apple,1
+339,T-shirt 339,Female,Tops,T-shirt,Cos,Black,Denim,Slim,Party,Vintage,Sleeveless,N/A,Comfortable,179.41,3.4,Pear,0
+340,Sweater 340,Female,Tops,Sweater,Zara,Yellow,Leather,Slim,Work,Classic,Long,N/A,Trendy,56.62,3.3,Pear,1
+341,Bag 341,Female,Accessories,Bag,Uniqlo,Blue,Polyester,Slim,Work,Bohemian,N/A,N/A,Comfortable,33.63,3.8,Hourglass,0
+342,Shorts 342,Female,Bottoms,Shorts,Arket,Purple,Leather,Oversized,Sport,Minimalist,N/A,Short,Casual,33.34,3.8,Apple,1
+343,Cardigan 343,Female,Outerwear,Cardigan,Mango,Brown,Wool,Loose,Party,Bohemian,N/A,N/A,Elegant,151.26,4.2,Rectangle,1
+344,Mini Dress 344,Female,Dresses,Mini Dress,Gap,Brown,Viscose,Loose,Party,Sporty,N/A,Long,Elegant,139.1,4.0,Hourglass,1
+345,Leggings 345,Female,Bottoms,Leggings,Asos,Purple,Silk,Slim,Formal,Trendy,N/A,Short,Trendy,155.31,4.6,Pear,1
+346,Casual Dress 346,Female,Dresses,Casual Dress,Uniqlo,Pink,Silk,Slim,Sport,Sporty,N/A,Short,Elegant,183.48,4.5,Rectangle,1
+347,Shorts 347,Female,Bottoms,Shorts,H&M,Green,Wool,Regular,Sport,Trendy,N/A,Short,Casual,148.3,3.8,Hourglass,1
+348,Boots 348,Female,Shoes,Boots,H&M,Brown,Silk,Loose,Casual,Trendy,N/A,N/A,Elegant,44.06,3.9,Rectangle,1
+349,T-shirt 349,Female,Tops,T-shirt,Arket,Blue,Linen,Loose,Work,Classic,Long,N/A,Casual,168.67,3.9,Pear,0
+350,Blazer 350,Female,Outerwear,Blazer,Cos,Brown,Viscose,Fitted,Sport,Sporty,N/A,N/A,Trendy,35.91,4.4,Hourglass,0
+351,Shirt 351,Female,Tops,Shirt,Arket,Grey,Linen,Fitted,Work,Bohemian,Sleeveless,N/A,Casual,133.41,4.7,Hourglass,1
+352,Scarf 352,Female,Accessories,Scarf,Asos,Yellow,Viscose,Fitted,Work,Sporty,N/A,N/A,Elegant,172.08,3.5,Pear,1
+353,Jewelry 353,Female,Accessories,Jewelry,Uniqlo,Red,Silk,Loose,Work,Bohemian,N/A,N/A,Trendy,141.37,3.0,Rectangle,0
+354,Sneakers 354,Female,Shoes,Sneakers,Zara,Blue,Silk,Loose,Party,Vintage,N/A,N/A,Comfortable,93.08,3.0,Hourglass,1
+355,Evening Dress 355,Female,Dresses,Evening Dress,Cos,Yellow,Polyester,Slim,Sport,Bohemian,N/A,Medium,Comfortable,188.91,3.8,Apple,1
+356,Sweater 356,Female,Tops,Sweater,Mango,Blue,Denim,Regular,Formal,Vintage,Sleeveless,N/A,Casual,61.2,4.2,Hourglass,1
+357,Shorts 357,Female,Bottoms,Shorts,Mango,Green,Denim,Fitted,Sport,Trendy,N/A,Medium,Casual,103.01,4.9,Pear,0
+358,Casual Dress 358,Female,Dresses,Casual Dress,H&M,Pink,Linen,Regular,Party,Vintage,N/A,Short,Comfortable,144.36,4.4,Apple,0
+359,Scarf 359,Female,Accessories,Scarf,Zara,Pink,Silk,Slim,Sport,Sporty,N/A,N/A,Elegant,124.35,3.9,Pear,0
+360,Coat 360,Female,Outerwear,Coat,Asos,Black,Viscose,Loose,Party,Minimalist,N/A,N/A,Trendy,164.51,4.9,Rectangle,1
+361,Leggings 361,Female,Bottoms,Leggings,Mango,White,Wool,Slim,Formal,Minimalist,N/A,Medium,Elegant,153.3,3.2,Rectangle,0
+362,Flats 362,Female,Shoes,Flats,H&M,Black,Leather,Oversized,Sport,Sporty,N/A,N/A,Elegant,127.42,4.0,Rectangle,1
+363,Casual Dress 363,Female,Dresses,Casual Dress,Arket,Yellow,Leather,Slim,Party,Bohemian,N/A,Short,Elegant,144.42,4.2,Apple,1
+364,Heels 364,Female,Shoes,Heels,Cos,Red,Silk,Fitted,Sport,Classic,N/A,N/A,Casual,173.46,4.9,Rectangle,1
+365,Trousers 365,Female,Bottoms,Trousers,Arket,Brown,Polyester,Loose,Sport,Trendy,N/A,Medium,Trendy,38.18,3.3,Apple,1
+366,Heels 366,Female,Shoes,Heels,Zara,Yellow,Leather,Oversized,Party,Sporty,N/A,N/A,Trendy,73.89,3.5,Hourglass,1
+367,Jacket 367,Female,Outerwear,Jacket,Gap,Red,Wool,Regular,Sport,Trendy,N/A,N/A,Trendy,33.77,5.0,Hourglass,0
+368,Skirt 368,Female,Bottoms,Skirt,Gap,Green,Leather,Regular,Party,Minimalist,N/A,Medium,Comfortable,34.81,3.9,Rectangle,1
+369,Leggings 369,Female,Bottoms,Leggings,Asos,White,Cotton,Fitted,Casual,Trendy,N/A,Long,Trendy,159.87,4.7,Rectangle,0
+370,Sneakers 370,Female,Shoes,Sneakers,Asos,Purple,Leather,Oversized,Formal,Bohemian,N/A,N/A,Casual,108.09,4.5,Rectangle,1
+371,Scarf 371,Female,Accessories,Scarf,Gap,Pink,Cotton,Loose,Formal,Minimalist,N/A,N/A,Comfortable,157.24,3.3,Apple,1
+372,Shirt 372,Female,Tops,Shirt,Cos,Blue,Wool,Slim,Sport,Trendy,Long,N/A,Comfortable,92.5,4.9,Hourglass,1
+373,Evening Dress 373,Female,Dresses,Evening Dress,Arket,Grey,Leather,Oversized,Work,Sporty,N/A,Long,Trendy,108.34,3.8,Hourglass,0
+374,Heels 374,Female,Shoes,Heels,Asos,Pink,Leather,Slim,Party,Trendy,N/A,N/A,Comfortable,180.92,3.7,Rectangle,1
+375,Heels 375,Female,Shoes,Heels,Gap,Purple,Viscose,Slim,Work,Trendy,N/A,N/A,Trendy,64.94,3.5,Apple,1
+376,Trousers 376,Female,Bottoms,Trousers,Zara,Red,Silk,Fitted,Casual,Sporty,N/A,Short,Casual,83.22,3.2,Pear,0
+377,Casual Dress 377,Female,Dresses,Casual Dress,Arket,Yellow,Leather,Loose,Formal,Bohemian,N/A,Short,Comfortable,21.16,4.5,Apple,0
+378,Trousers 378,Female,Bottoms,Trousers,Arket,Black,Linen,Fitted,Formal,Vintage,N/A,Medium,Elegant,105.62,4.3,Pear,0
+379,Tank Top 379,Female,Tops,Tank Top,Gap,Purple,Silk,Regular,Sport,Vintage,Sleeveless,N/A,Trendy,26.28,4.1,Hourglass,1
+380,Sweater 380,Female,Tops,Sweater,Uniqlo,White,Leather,Slim,Sport,Classic,Short,N/A,Elegant,184.69,3.4,Rectangle,0
+381,Tank Top 381,Female,Tops,Tank Top,Asos,Brown,Linen,Loose,Party,Bohemian,Sleeveless,N/A,Casual,57.94,4.1,Apple,1
+382,Belt 382,Female,Accessories,Belt,H&M,Grey,Wool,Fitted,Party,Sporty,N/A,N/A,Trendy,159.54,3.5,Rectangle,0
+383,Boots 383,Female,Shoes,Boots,H&M,Yellow,Denim,Oversized,Party,Classic,N/A,N/A,Elegant,142.13,3.6,Pear,1
+384,Boots 384,Female,Shoes,Boots,Gap,Red,Linen,Regular,Casual,Bohemian,N/A,N/A,Trendy,193.4,3.0,Hourglass,1
+385,Blazer 385,Female,Outerwear,Blazer,Gap,Blue,Polyester,Oversized,Party,Sporty,N/A,N/A,Trendy,76.37,4.7,Pear,1
+386,Sweater 386,Female,Tops,Sweater,Asos,Yellow,Leather,Regular,Sport,Sporty,3/4,N/A,Comfortable,36.62,3.3,Hourglass,0
+387,Bag 387,Female,Accessories,Bag,Zara,White,Denim,Regular,Formal,Classic,N/A,N/A,Elegant,136.55,3.5,Rectangle,1
+388,Boots 388,Female,Shoes,Boots,H&M,Black,Viscose,Loose,Sport,Classic,N/A,N/A,Casual,64.9,4.4,Rectangle,1
+389,Cardigan 389,Female,Outerwear,Cardigan,Arket,Red,Viscose,Slim,Casual,Trendy,N/A,N/A,Elegant,189.24,4.2,Hourglass,1
+390,Bag 390,Female,Accessories,Bag,Cos,Black,Silk,Fitted,Formal,Trendy,N/A,N/A,Elegant,127.29,3.9,Apple,1
+391,Leggings 391,Female,Bottoms,Leggings,Cos,Black,Denim,Oversized,Sport,Bohemian,N/A,Medium,Casual,167.78,4.1,Rectangle,1
+392,Trousers 392,Female,Bottoms,Trousers,Zara,Red,Cotton,Loose,Work,Vintage,N/A,Medium,Casual,33.62,3.7,Rectangle,1
+393,Sneakers 393,Female,Shoes,Sneakers,Zara,White,Cotton,Oversized,Party,Sporty,N/A,N/A,Comfortable,115.81,3.2,Pear,1
+394,Sneakers 394,Female,Shoes,Sneakers,Cos,Brown,Linen,Slim,Formal,Vintage,N/A,N/A,Trendy,82.55,3.1,Hourglass,0
+395,Shirt 395,Female,Tops,Shirt,Arket,Black,Cotton,Slim,Formal,Sporty,Long,N/A,Casual,154.13,3.2,Rectangle,1
+396,Scarf 396,Female,Accessories,Scarf,Zara,Black,Linen,Regular,Work,Classic,N/A,N/A,Elegant,104.0,4.0,Pear,1
+397,Scarf 397,Female,Accessories,Scarf,Asos,Grey,Wool,Loose,Work,Classic,N/A,N/A,Comfortable,74.59,4.9,Pear,1
+398,Jeans 398,Female,Bottoms,Jeans,Arket,Purple,Polyester,Regular,Work,Trendy,N/A,Medium,Elegant,137.75,4.2,Hourglass,1
+399,Belt 399,Female,Accessories,Belt,Mango,Pink,Leather,Oversized,Party,Bohemian,N/A,N/A,Comfortable,139.12,3.2,Rectangle,0
+400,Mini Dress 400,Female,Dresses,Mini Dress,H&M,Yellow,Leather,Fitted,Work,Classic,N/A,Long,Comfortable,193.21,3.9,Hourglass,1
+401,Leggings 401,Female,Bottoms,Leggings,Asos,Red,Leather,Loose,Sport,Sporty,N/A,Short,Elegant,50.28,4.8,Rectangle,0
+402,Maxi Dress 402,Female,Dresses,Maxi Dress,Zara,Pink,Wool,Regular,Sport,Bohemian,N/A,Long,Elegant,76.99,3.6,Pear,1
+403,Trousers 403,Female,Bottoms,Trousers,Mango,Green,Wool,Oversized,Formal,Bohemian,N/A,Medium,Casual,138.45,3.0,Hourglass,1
+404,Jewelry 404,Female,Accessories,Jewelry,Gap,Pink,Linen,Regular,Formal,Trendy,N/A,N/A,Trendy,69.39,4.8,Pear,1
+405,Maxi Dress 405,Female,Dresses,Maxi Dress,Uniqlo,Brown,Denim,Loose,Casual,Minimalist,N/A,Long,Trendy,62.1,3.4,Hourglass,1
+406,Scarf 406,Female,Accessories,Scarf,Cos,Black,Silk,Loose,Work,Bohemian,N/A,N/A,Elegant,24.64,4.2,Rectangle,1
+407,Jeans 407,Female,Bottoms,Jeans,Uniqlo,Purple,Cotton,Regular,Party,Vintage,N/A,Long,Casual,75.3,4.1,Pear,1
+408,Leggings 408,Female,Bottoms,Leggings,Asos,Purple,Polyester,Regular,Casual,Sporty,N/A,Medium,Elegant,38.04,3.0,Pear,0
+409,Trousers 409,Female,Bottoms,Trousers,Uniqlo,Green,Wool,Fitted,Casual,Sporty,N/A,Medium,Trendy,26.47,4.9,Rectangle,0
+410,Tank Top 410,Female,Tops,Tank Top,H&M,Blue,Wool,Loose,Formal,Sporty,Short,N/A,Trendy,76.47,3.5,Pear,1
+411,Flats 411,Female,Shoes,Flats,Arket,Grey,Polyester,Regular,Party,Bohemian,N/A,N/A,Comfortable,121.89,4.5,Rectangle,1
+412,Scarf 412,Female,Accessories,Scarf,Asos,Black,Viscose,Fitted,Casual,Minimalist,N/A,N/A,Casual,35.77,3.2,Hourglass,1
+413,Boots 413,Female,Shoes,Boots,Gap,Green,Linen,Regular,Work,Minimalist,N/A,N/A,Trendy,156.64,4.5,Rectangle,1
+414,Jewelry 414,Female,Accessories,Jewelry,Uniqlo,Brown,Wool,Fitted,Party,Minimalist,N/A,N/A,Casual,46.86,3.5,Hourglass,1
+415,Leggings 415,Female,Bottoms,Leggings,Cos,Red,Linen,Fitted,Party,Trendy,N/A,Short,Comfortable,135.47,3.5,Pear,1
+416,Jacket 416,Female,Outerwear,Jacket,Arket,Blue,Denim,Oversized,Casual,Minimalist,N/A,N/A,Casual,118.2,3.2,Apple,0
+417,Scarf 417,Female,Accessories,Scarf,Mango,Grey,Polyester,Oversized,Work,Minimalist,N/A,N/A,Elegant,25.4,3.9,Rectangle,1
+418,Evening Dress 418,Female,Dresses,Evening Dress,Cos,Blue,Cotton,Fitted,Work,Bohemian,N/A,Long,Casual,158.24,3.9,Pear,1
+419,Cardigan 419,Female,Outerwear,Cardigan,Zara,Pink,Wool,Loose,Casual,Bohemian,N/A,N/A,Comfortable,37.92,4.2,Rectangle,1
+420,T-shirt 420,Female,Tops,T-shirt,Uniqlo,Black,Viscose,Oversized,Work,Trendy,Sleeveless,N/A,Elegant,128.44,4.0,Rectangle,0
+421,Skirt 421,Female,Bottoms,Skirt,Uniqlo,Blue,Silk,Loose,Formal,Bohemian,N/A,Short,Elegant,128.57,4.4,Hourglass,0
+422,Coat 422,Female,Outerwear,Coat,Gap,Purple,Leather,Fitted,Formal,Minimalist,N/A,N/A,Elegant,62.0,4.3,Apple,1
+423,Heels 423,Female,Shoes,Heels,Asos,Grey,Cotton,Oversized,Formal,Bohemian,N/A,N/A,Comfortable,152.15,3.7,Pear,1
+424,Cardigan 424,Female,Outerwear,Cardigan,Zara,Brown,Cotton,Regular,Casual,Trendy,N/A,N/A,Trendy,25.01,4.3,Apple,1
+425,Cardigan 425,Female,Outerwear,Cardigan,Cos,White,Viscose,Slim,Formal,Vintage,N/A,N/A,Comfortable,180.27,4.2,Apple,0
+426,Heels 426,Female,Shoes,Heels,Cos,Green,Polyester,Regular,Formal,Minimalist,N/A,N/A,Elegant,45.79,4.4,Hourglass,1
+427,Flats 427,Female,Shoes,Flats,Asos,Purple,Leather,Slim,Work,Minimalist,N/A,N/A,Trendy,190.27,3.6,Hourglass,1
+428,Casual Dress 428,Female,Dresses,Casual Dress,Gap,Green,Leather,Loose,Sport,Classic,N/A,Short,Comfortable,120.18,3.7,Hourglass,1
+429,T-shirt 429,Female,Tops,T-shirt,Cos,White,Wool,Fitted,Party,Minimalist,Sleeveless,N/A,Trendy,71.89,3.6,Rectangle,0
+430,Casual Dress 430,Female,Dresses,Casual Dress,Gap,Blue,Linen,Fitted,Party,Minimalist,N/A,Long,Casual,112.6,3.2,Apple,1
+431,Leggings 431,Female,Bottoms,Leggings,Mango,Purple,Leather,Slim,Sport,Minimalist,N/A,Long,Trendy,51.84,5.0,Hourglass,1
+432,Belt 432,Female,Accessories,Belt,Asos,Blue,Silk,Loose,Casual,Trendy,N/A,N/A,Casual,75.03,3.8,Apple,1
+433,Flats 433,Female,Shoes,Flats,Uniqlo,Black,Denim,Oversized,Party,Vintage,N/A,N/A,Comfortable,41.52,4.1,Hourglass,1
+434,Blazer 434,Female,Outerwear,Blazer,Cos,Blue,Linen,Loose,Work,Bohemian,N/A,N/A,Casual,141.27,4.5,Hourglass,1
+435,Sneakers 435,Female,Shoes,Sneakers,Cos,Blue,Leather,Oversized,Formal,Trendy,N/A,N/A,Trendy,70.81,3.6,Apple,1
+436,Cardigan 436,Female,Outerwear,Cardigan,Uniqlo,Pink,Denim,Oversized,Party,Trendy,N/A,N/A,Elegant,167.61,3.1,Rectangle,0
+437,Belt 437,Female,Accessories,Belt,Gap,Grey,Cotton,Regular,Sport,Classic,N/A,N/A,Comfortable,165.79,4.2,Pear,1
+438,Maxi Dress 438,Female,Dresses,Maxi Dress,Mango,Red,Cotton,Oversized,Formal,Sporty,N/A,Medium,Trendy,84.55,4.8,Pear,1
+439,Shirt 439,Female,Tops,Shirt,Zara,Grey,Linen,Slim,Sport,Sporty,3/4,N/A,Comfortable,187.52,4.4,Pear,1
+440,Bag 440,Female,Accessories,Bag,Arket,Pink,Polyester,Oversized,Party,Classic,N/A,N/A,Elegant,166.84,3.9,Apple,1
+441,Scarf 441,Female,Accessories,Scarf,Cos,Black,Denim,Oversized,Work,Vintage,N/A,N/A,Comfortable,101.38,5.0,Pear,1
+442,Flats 442,Female,Shoes,Flats,Cos,Red,Polyester,Slim,Formal,Sporty,N/A,N/A,Casual,191.82,3.3,Pear,0
+443,Heels 443,Female,Shoes,Heels,Cos,Red,Cotton,Slim,Sport,Vintage,N/A,N/A,Trendy,49.28,4.5,Rectangle,1
+444,Jacket 444,Female,Outerwear,Jacket,Arket,White,Cotton,Fitted,Party,Vintage,N/A,N/A,Trendy,164.54,4.1,Rectangle,1
+445,Bag 445,Female,Accessories,Bag,H&M,Blue,Viscose,Loose,Party,Minimalist,N/A,N/A,Casual,34.51,4.9,Pear,1
+446,Sweater 446,Female,Tops,Sweater,Cos,Grey,Denim,Regular,Sport,Minimalist,Long,N/A,Trendy,161.02,3.6,Rectangle,1
+447,Trousers 447,Female,Bottoms,Trousers,Arket,Brown,Wool,Oversized,Party,Vintage,N/A,Medium,Comfortable,199.21,3.0,Pear,1
+448,Flats 448,Female,Shoes,Flats,Cos,Pink,Cotton,Fitted,Sport,Vintage,N/A,N/A,Casual,122.04,3.7,Pear,1
+449,Flats 449,Female,Shoes,Flats,Cos,White,Denim,Loose,Formal,Minimalist,N/A,N/A,Elegant,58.94,3.9,Rectangle,0
+450,Mini Dress 450,Female,Dresses,Mini Dress,Uniqlo,White,Silk,Slim,Formal,Vintage,N/A,Medium,Elegant,168.67,4.3,Apple,1
+451,Boots 451,Female,Shoes,Boots,Uniqlo,Pink,Silk,Oversized,Party,Classic,N/A,N/A,Casual,23.78,4.6,Apple,1
+452,Leggings 452,Female,Bottoms,Leggings,Asos,Brown,Denim,Regular,Work,Bohemian,N/A,Long,Comfortable,53.2,3.4,Rectangle,1
+453,Blazer 453,Female,Outerwear,Blazer,Cos,Blue,Denim,Regular,Sport,Minimalist,N/A,N/A,Comfortable,31.17,3.1,Rectangle,1
+454,Mini Dress 454,Female,Dresses,Mini Dress,Zara,Green,Cotton,Regular,Casual,Sporty,N/A,Short,Casual,101.21,3.7,Hourglass,1
+455,T-shirt 455,Female,Tops,T-shirt,H&M,Purple,Cotton,Oversized,Formal,Sporty,3/4,N/A,Elegant,64.25,3.7,Rectangle,1
+456,Boots 456,Female,Shoes,Boots,Zara,White,Linen,Fitted,Party,Sporty,N/A,N/A,Trendy,33.82,3.0,Apple,0
+457,Mini Dress 457,Female,Dresses,Mini Dress,Arket,Purple,Leather,Oversized,Sport,Classic,N/A,Medium,Casual,37.72,4.9,Hourglass,1
+458,Bag 458,Female,Accessories,Bag,Mango,Green,Cotton,Oversized,Formal,Trendy,N/A,N/A,Elegant,125.79,3.2,Rectangle,1
+459,Heels 459,Female,Shoes,Heels,Arket,Purple,Viscose,Loose,Party,Bohemian,N/A,N/A,Comfortable,63.32,4.7,Pear,1
+460,T-shirt 460,Female,Tops,T-shirt,Uniqlo,Pink,Linen,Loose,Formal,Minimalist,Sleeveless,N/A,Trendy,95.6,4.2,Rectangle,1
+461,Jacket 461,Female,Outerwear,Jacket,Cos,Black,Wool,Regular,Party,Trendy,N/A,N/A,Comfortable,94.85,4.1,Apple,1
+462,Coat 462,Female,Outerwear,Coat,Cos,Blue,Silk,Fitted,Sport,Sporty,N/A,N/A,Casual,98.13,3.3,Apple,0
+463,Mini Dress 463,Female,Dresses,Mini Dress,Arket,Pink,Leather,Fitted,Party,Trendy,N/A,Long,Comfortable,49.06,3.9,Rectangle,1
+464,Coat 464,Female,Outerwear,Coat,Asos,Blue,Viscose,Loose,Formal,Trendy,N/A,N/A,Trendy,121.5,3.5,Apple,1
+465,Shirt 465,Female,Tops,Shirt,H&M,Yellow,Leather,Fitted,Work,Classic,Sleeveless,N/A,Trendy,67.04,3.8,Apple,1
+466,Jeans 466,Female,Bottoms,Jeans,H&M,White,Cotton,Loose,Casual,Vintage,N/A,Medium,Elegant,24.31,4.2,Hourglass,0
+467,Boots 467,Female,Shoes,Boots,Zara,Yellow,Denim,Regular,Casual,Minimalist,N/A,N/A,Casual,42.57,3.5,Apple,0
+468,Sneakers 468,Female,Shoes,Sneakers,Gap,White,Cotton,Regular,Work,Bohemian,N/A,N/A,Comfortable,97.34,4.5,Rectangle,0
+469,Skirt 469,Female,Bottoms,Skirt,Zara,White,Leather,Oversized,Formal,Trendy,N/A,Short,Casual,126.93,4.2,Pear,1
+470,Maxi Dress 470,Female,Dresses,Maxi Dress,Arket,Brown,Polyester,Slim,Sport,Trendy,N/A,Short,Casual,128.87,3.8,Hourglass,1
+471,Blouse 471,Female,Tops,Blouse,Gap,Black,Leather,Loose,Casual,Minimalist,Short,N/A,Comfortable,139.26,4.6,Rectangle,1
+472,Flats 472,Female,Shoes,Flats,H&M,Brown,Wool,Slim,Party,Sporty,N/A,N/A,Trendy,181.53,3.5,Rectangle,1
+473,Leggings 473,Female,Bottoms,Leggings,Gap,Yellow,Wool,Oversized,Work,Trendy,N/A,Short,Trendy,112.2,4.4,Hourglass,0
+474,Boots 474,Female,Shoes,Boots,Mango,Brown,Denim,Fitted,Casual,Trendy,N/A,N/A,Trendy,90.84,3.3,Pear,1
+475,Shorts 475,Female,Bottoms,Shorts,H&M,Pink,Linen,Loose,Formal,Bohemian,N/A,Medium,Comfortable,136.14,4.5,Rectangle,1
+476,Blazer 476,Female,Outerwear,Blazer,Cos,Yellow,Cotton,Oversized,Casual,Minimalist,N/A,N/A,Comfortable,157.73,3.3,Rectangle,1
+477,Scarf 477,Female,Accessories,Scarf,Zara,Purple,Leather,Loose,Formal,Minimalist,N/A,N/A,Trendy,165.59,4.8,Rectangle,1
+478,Evening Dress 478,Female,Dresses,Evening Dress,H&M,Red,Cotton,Regular,Work,Sporty,N/A,Short,Comfortable,110.1,4.3,Pear,0
+479,Belt 479,Female,Accessories,Belt,Gap,Blue,Denim,Fitted,Party,Trendy,N/A,N/A,Trendy,79.19,4.3,Pear,1
+480,Mini Dress 480,Female,Dresses,Mini Dress,Asos,Grey,Denim,Slim,Work,Classic,N/A,Short,Comfortable,34.75,4.3,Rectangle,1
+481,Bag 481,Female,Accessories,Bag,Asos,Pink,Denim,Slim,Party,Sporty,N/A,N/A,Comfortable,89.01,3.3,Rectangle,1
+482,Blouse 482,Female,Tops,Blouse,Arket,Red,Wool,Slim,Party,Classic,Sleeveless,N/A,Trendy,169.17,4.7,Hourglass,1
+483,Mini Dress 483,Female,Dresses,Mini Dress,Cos,Black,Silk,Oversized,Formal,Trendy,N/A,Medium,Elegant,78.7,3.1,Rectangle,1
+484,Blazer 484,Female,Outerwear,Blazer,Asos,Blue,Linen,Fitted,Casual,Trendy,N/A,N/A,Trendy,195.97,4.2,Hourglass,0
+485,Shirt 485,Female,Tops,Shirt,Zara,White,Linen,Oversized,Casual,Vintage,Long,N/A,Elegant,99.32,4.8,Rectangle,0
+486,Tank Top 486,Female,Tops,Tank Top,Cos,White,Cotton,Fitted,Casual,Sporty,Short,N/A,Trendy,95.99,4.6,Rectangle,1
+487,Trousers 487,Female,Bottoms,Trousers,Asos,Black,Denim,Slim,Formal,Trendy,N/A,Short,Comfortable,77.75,4.2,Rectangle,1
+488,Flats 488,Female,Shoes,Flats,Asos,Blue,Cotton,Fitted,Casual,Vintage,N/A,N/A,Elegant,59.53,3.0,Hourglass,1
+489,Belt 489,Female,Accessories,Belt,H&M,Pink,Wool,Loose,Casual,Trendy,N/A,N/A,Comfortable,187.19,3.9,Hourglass,1
+490,Heels 490,Female,Shoes,Heels,Uniqlo,Black,Silk,Regular,Casual,Minimalist,N/A,N/A,Trendy,198.98,3.5,Rectangle,1
+491,Shirt 491,Female,Tops,Shirt,Asos,White,Linen,Fitted,Casual,Vintage,Sleeveless,N/A,Comfortable,166.71,4.8,Pear,1
+492,Evening Dress 492,Female,Dresses,Evening Dress,H&M,White,Polyester,Oversized,Party,Trendy,N/A,Medium,Comfortable,155.82,3.5,Apple,1
+493,Sweater 493,Female,Tops,Sweater,H&M,Green,Polyester,Slim,Party,Minimalist,Long,N/A,Comfortable,41.94,3.0,Hourglass,1
+494,Jewelry 494,Female,Accessories,Jewelry,Zara,Grey,Cotton,Slim,Party,Sporty,N/A,N/A,Comfortable,31.06,3.4,Pear,1
+495,Scarf 495,Female,Accessories,Scarf,Gap,Blue,Cotton,Regular,Formal,Classic,N/A,N/A,Comfortable,81.08,4.4,Pear,0
+496,Scarf 496,Female,Accessories,Scarf,Zara,Yellow,Linen,Loose,Party,Classic,N/A,N/A,Trendy,23.74,4.5,Apple,1
+497,Heels 497,Female,Shoes,Heels,Mango,Black,Denim,Slim,Party,Vintage,N/A,N/A,Casual,45.02,3.9,Pear,0
+498,Jacket 498,Female,Outerwear,Jacket,Gap,Brown,Leather,Loose,Casual,Classic,N/A,N/A,Comfortable,179.87,3.4,Rectangle,1
+499,Leggings 499,Female,Bottoms,Leggings,Gap,Pink,Leather,Loose,Formal,Trendy,N/A,Medium,Casual,100.5,4.7,Pear,1
+500,Jacket 500,Female,Outerwear,Jacket,Cos,Green,Polyester,Loose,Formal,Sporty,N/A,N/A,Casual,53.47,4.9,Apple,1
+501,Blazer 501,Female,Outerwear,Blazer,H&M,Black,Viscose,Oversized,Work,Bohemian,N/A,N/A,Casual,147.07,4.0,Pear,0
+502,Scarf 502,Female,Accessories,Scarf,Asos,Brown,Denim,Loose,Work,Trendy,N/A,N/A,Casual,188.85,4.8,Rectangle,1
+503,Skirt 503,Female,Bottoms,Skirt,Arket,Purple,Cotton,Fitted,Sport,Sporty,N/A,Long,Elegant,46.73,4.2,Hourglass,1
+504,Jacket 504,Female,Outerwear,Jacket,Zara,Brown,Denim,Regular,Party,Minimalist,N/A,N/A,Trendy,125.57,4.1,Pear,1
+505,Tank Top 505,Female,Tops,Tank Top,H&M,Brown,Polyester,Oversized,Formal,Vintage,Sleeveless,N/A,Casual,143.1,3.1,Rectangle,1
+506,Evening Dress 506,Female,Dresses,Evening Dress,Zara,Green,Leather,Loose,Work,Sporty,N/A,Short,Casual,118.19,3.4,Apple,0
+507,Sneakers 507,Female,Shoes,Sneakers,H&M,Purple,Silk,Slim,Sport,Classic,N/A,N/A,Casual,49.11,4.9,Hourglass,1
+508,Sneakers 508,Female,Shoes,Sneakers,H&M,Pink,Wool,Regular,Work,Classic,N/A,N/A,Elegant,151.2,3.6,Apple,1
+509,T-shirt 509,Female,Tops,T-shirt,Mango,Red,Polyester,Loose,Sport,Bohemian,3/4,N/A,Casual,76.53,4.0,Hourglass,0
+510,Evening Dress 510,Female,Dresses,Evening Dress,Gap,Brown,Cotton,Regular,Formal,Sporty,N/A,Short,Elegant,169.29,3.4,Apple,1
+511,Sweater 511,Female,Tops,Sweater,Zara,Black,Leather,Loose,Party,Classic,Sleeveless,N/A,Elegant,85.39,4.6,Apple,1
+512,Belt 512,Female,Accessories,Belt,Gap,Yellow,Wool,Slim,Casual,Classic,N/A,N/A,Elegant,31.25,3.8,Hourglass,1
+513,Coat 513,Female,Outerwear,Coat,Asos,Red,Leather,Slim,Party,Trendy,N/A,N/A,Elegant,127.36,4.0,Apple,1
+514,Mini Dress 514,Female,Dresses,Mini Dress,Gap,Brown,Denim,Regular,Sport,Sporty,N/A,Short,Trendy,193.18,4.1,Pear,0
+515,Shorts 515,Female,Bottoms,Shorts,H&M,Green,Silk,Oversized,Formal,Trendy,N/A,Short,Comfortable,63.62,4.3,Pear,0
+516,Shorts 516,Female,Bottoms,Shorts,Gap,Blue,Viscose,Oversized,Formal,Minimalist,N/A,Medium,Trendy,75.69,4.9,Pear,0
+517,Coat 517,Female,Outerwear,Coat,H&M,Red,Denim,Fitted,Party,Bohemian,N/A,N/A,Elegant,57.26,4.7,Apple,1
+518,Casual Dress 518,Female,Dresses,Casual Dress,Uniqlo,Blue,Polyester,Fitted,Work,Vintage,N/A,Short,Comfortable,45.3,3.6,Pear,0
+519,Sneakers 519,Female,Shoes,Sneakers,Uniqlo,Grey,Leather,Regular,Work,Bohemian,N/A,N/A,Comfortable,191.56,4.4,Hourglass,0
+520,Belt 520,Female,Accessories,Belt,Zara,Brown,Polyester,Slim,Casual,Bohemian,N/A,N/A,Elegant,166.08,4.0,Rectangle,1
+521,Heels 521,Female,Shoes,Heels,H&M,Green,Linen,Slim,Sport,Trendy,N/A,N/A,Casual,42.34,3.2,Pear,1
+522,Boots 522,Female,Shoes,Boots,Uniqlo,Purple,Viscose,Oversized,Casual,Trendy,N/A,N/A,Trendy,70.33,3.3,Hourglass,0
+523,Cardigan 523,Female,Outerwear,Cardigan,Asos,Red,Wool,Regular,Sport,Vintage,N/A,N/A,Elegant,174.08,4.5,Pear,1
+524,Shorts 524,Female,Bottoms,Shorts,Asos,Pink,Viscose,Slim,Casual,Trendy,N/A,Medium,Elegant,26.61,3.9,Hourglass,1
+525,Belt 525,Female,Accessories,Belt,Cos,Black,Denim,Regular,Party,Trendy,N/A,N/A,Trendy,195.04,4.0,Apple,0
+526,Tank Top 526,Female,Tops,Tank Top,H&M,Yellow,Silk,Slim,Sport,Minimalist,3/4,N/A,Elegant,55.09,4.0,Hourglass,1
+527,Trousers 527,Female,Bottoms,Trousers,Zara,Pink,Polyester,Slim,Sport,Sporty,N/A,Long,Casual,149.43,4.1,Apple,1
+528,Jeans 528,Female,Bottoms,Jeans,Mango,White,Silk,Loose,Party,Trendy,N/A,Short,Elegant,137.68,3.7,Hourglass,0
+529,Jacket 529,Female,Outerwear,Jacket,H&M,Pink,Silk,Slim,Party,Trendy,N/A,N/A,Elegant,121.64,4.0,Apple,1
+530,Coat 530,Female,Outerwear,Coat,Uniqlo,White,Wool,Loose,Formal,Bohemian,N/A,N/A,Elegant,50.56,3.2,Pear,0
+531,Jeans 531,Female,Bottoms,Jeans,Asos,Green,Polyester,Fitted,Party,Vintage,N/A,Long,Elegant,112.75,3.2,Rectangle,0
+532,Mini Dress 532,Female,Dresses,Mini Dress,Gap,White,Wool,Fitted,Sport,Trendy,N/A,Long,Casual,90.94,4.7,Hourglass,0
+533,Jewelry 533,Female,Accessories,Jewelry,Zara,Green,Wool,Fitted,Party,Trendy,N/A,N/A,Trendy,132.23,3.3,Pear,1
+534,Cardigan 534,Female,Outerwear,Cardigan,Uniqlo,Red,Wool,Slim,Sport,Bohemian,N/A,N/A,Trendy,130.99,3.1,Apple,1
+535,Sneakers 535,Female,Shoes,Sneakers,Zara,Pink,Leather,Fitted,Party,Sporty,N/A,N/A,Casual,197.44,4.7,Rectangle,0
+536,Sweater 536,Female,Tops,Sweater,Gap,Brown,Wool,Slim,Sport,Classic,3/4,N/A,Casual,184.38,3.8,Hourglass,0
+537,Trousers 537,Female,Bottoms,Trousers,Mango,Pink,Polyester,Fitted,Formal,Sporty,N/A,Long,Elegant,97.16,4.3,Rectangle,1
+538,Flats 538,Female,Shoes,Flats,Uniqlo,Brown,Denim,Slim,Work,Vintage,N/A,N/A,Comfortable,63.61,3.4,Pear,1
+539,Shorts 539,Female,Bottoms,Shorts,Zara,Pink,Silk,Regular,Sport,Vintage,N/A,Long,Casual,176.52,3.4,Rectangle,1
+540,Blouse 540,Female,Tops,Blouse,Zara,Red,Wool,Slim,Work,Trendy,Sleeveless,N/A,Trendy,61.1,3.1,Apple,0
+541,Blouse 541,Female,Tops,Blouse,Zara,Yellow,Denim,Regular,Formal,Classic,Long,N/A,Elegant,163.22,3.2,Rectangle,1
+542,Jeans 542,Female,Bottoms,Jeans,Asos,Yellow,Viscose,Loose,Party,Trendy,N/A,Long,Trendy,104.04,3.7,Apple,1
+543,Mini Dress 543,Female,Dresses,Mini Dress,Asos,Red,Denim,Slim,Formal,Classic,N/A,Medium,Comfortable,96.83,3.2,Apple,1
+544,Blazer 544,Female,Outerwear,Blazer,H&M,Pink,Linen,Fitted,Sport,Minimalist,N/A,N/A,Trendy,112.27,3.6,Pear,1
+545,Evening Dress 545,Female,Dresses,Evening Dress,Mango,White,Linen,Oversized,Sport,Minimalist,N/A,Long,Casual,56.25,3.0,Apple,1
+546,Trousers 546,Female,Bottoms,Trousers,Mango,Pink,Polyester,Regular,Casual,Vintage,N/A,Long,Casual,101.04,3.5,Rectangle,1
+547,Casual Dress 547,Female,Dresses,Casual Dress,Asos,Black,Silk,Slim,Work,Sporty,N/A,Short,Casual,23.93,4.5,Apple,0
+548,Jacket 548,Female,Outerwear,Jacket,Asos,Grey,Denim,Loose,Sport,Trendy,N/A,N/A,Casual,40.15,4.2,Pear,1
+549,Sweater 549,Female,Tops,Sweater,H&M,Brown,Viscose,Slim,Casual,Trendy,Sleeveless,N/A,Casual,190.17,3.1,Pear,1
+550,Coat 550,Female,Outerwear,Coat,Cos,Purple,Silk,Fitted,Work,Trendy,N/A,N/A,Comfortable,70.86,3.6,Hourglass,1
+551,Boots 551,Female,Shoes,Boots,H&M,Green,Denim,Slim,Party,Classic,N/A,N/A,Comfortable,84.4,3.1,Hourglass,1
+552,Heels 552,Female,Shoes,Heels,Mango,Yellow,Viscose,Loose,Work,Vintage,N/A,N/A,Casual,183.73,3.0,Pear,1
+553,Scarf 553,Female,Accessories,Scarf,H&M,Brown,Denim,Oversized,Casual,Classic,N/A,N/A,Comfortable,66.37,3.9,Hourglass,1
+554,Boots 554,Female,Shoes,Boots,H&M,Green,Linen,Loose,Casual,Minimalist,N/A,N/A,Trendy,50.45,5.0,Apple,0
+555,Cardigan 555,Female,Outerwear,Cardigan,Mango,Purple,Silk,Loose,Work,Trendy,N/A,N/A,Elegant,198.25,4.2,Apple,1
+556,Maxi Dress 556,Female,Dresses,Maxi Dress,Arket,Black,Cotton,Oversized,Casual,Minimalist,N/A,Short,Comfortable,123.77,3.7,Hourglass,1
+557,Sneakers 557,Female,Shoes,Sneakers,Mango,Black,Polyester,Loose,Party,Sporty,N/A,N/A,Comfortable,112.0,3.9,Pear,0
+558,Coat 558,Female,Outerwear,Coat,Uniqlo,Pink,Cotton,Fitted,Formal,Minimalist,N/A,N/A,Trendy,124.96,4.4,Rectangle,1
+559,Coat 559,Female,Outerwear,Coat,Uniqlo,Purple,Denim,Slim,Party,Bohemian,N/A,N/A,Elegant,64.57,3.7,Hourglass,1
+560,Sweater 560,Female,Tops,Sweater,Gap,White,Denim,Oversized,Work,Sporty,Sleeveless,N/A,Trendy,167.92,3.3,Rectangle,1
+561,Coat 561,Female,Outerwear,Coat,Mango,White,Polyester,Oversized,Sport,Trendy,N/A,N/A,Elegant,100.05,4.2,Pear,1
+562,Bag 562,Female,Accessories,Bag,Arket,Blue,Silk,Loose,Formal,Sporty,N/A,N/A,Elegant,127.31,4.5,Pear,1
+563,Belt 563,Female,Accessories,Belt,H&M,Green,Polyester,Loose,Party,Sporty,N/A,N/A,Elegant,191.6,3.1,Hourglass,1
+564,Shirt 564,Female,Tops,Shirt,Asos,White,Silk,Regular,Casual,Minimalist,Long,N/A,Comfortable,94.01,4.4,Rectangle,1
+565,Flats 565,Female,Shoes,Flats,Cos,Red,Leather,Loose,Party,Bohemian,N/A,N/A,Trendy,63.5,3.1,Pear,1
+566,Jacket 566,Female,Outerwear,Jacket,Asos,Red,Linen,Fitted,Party,Sporty,N/A,N/A,Casual,52.92,3.5,Apple,1
+567,Shirt 567,Female,Tops,Shirt,Gap,White,Silk,Oversized,Party,Bohemian,Long,N/A,Elegant,74.74,4.6,Rectangle,1
+568,Cardigan 568,Female,Outerwear,Cardigan,Mango,Red,Viscose,Fitted,Casual,Classic,N/A,N/A,Casual,122.42,4.1,Pear,0
+569,Jewelry 569,Female,Accessories,Jewelry,Asos,Blue,Denim,Fitted,Formal,Bohemian,N/A,N/A,Elegant,180.02,4.1,Pear,1
+570,Mini Dress 570,Female,Dresses,Mini Dress,Arket,Pink,Wool,Regular,Casual,Minimalist,N/A,Short,Elegant,66.46,3.9,Rectangle,0
+571,Boots 571,Female,Shoes,Boots,Cos,Pink,Denim,Regular,Sport,Classic,N/A,N/A,Comfortable,135.9,4.7,Apple,1
+572,Blouse 572,Female,Tops,Blouse,Arket,Green,Viscose,Regular,Work,Vintage,Long,N/A,Comfortable,72.68,4.1,Pear,1
+573,Coat 573,Female,Outerwear,Coat,Arket,Black,Leather,Loose,Formal,Minimalist,N/A,N/A,Elegant,115.07,3.9,Rectangle,1
+574,Jacket 574,Female,Outerwear,Jacket,Arket,Red,Leather,Fitted,Party,Sporty,N/A,N/A,Elegant,131.87,3.4,Rectangle,0
+575,Boots 575,Female,Shoes,Boots,Cos,Green,Viscose,Oversized,Formal,Vintage,N/A,N/A,Comfortable,101.71,4.0,Rectangle,1
+576,Heels 576,Female,Shoes,Heels,Mango,Brown,Denim,Oversized,Party,Vintage,N/A,N/A,Trendy,137.76,5.0,Rectangle,1
+577,Boots 577,Female,Shoes,Boots,Arket,Grey,Linen,Regular,Party,Minimalist,N/A,N/A,Comfortable,142.57,4.8,Rectangle,0
+578,Blazer 578,Female,Outerwear,Blazer,Zara,Purple,Denim,Oversized,Party,Bohemian,N/A,N/A,Elegant,168.75,4.4,Hourglass,1
+579,Blouse 579,Female,Tops,Blouse,H&M,Grey,Wool,Regular,Formal,Minimalist,3/4,N/A,Elegant,187.67,3.7,Hourglass,1
+580,Leggings 580,Female,Bottoms,Leggings,Cos,Brown,Wool,Fitted,Work,Trendy,N/A,Medium,Comfortable,68.27,3.6,Pear,1
+581,Shirt 581,Female,Tops,Shirt,Uniqlo,Red,Viscose,Fitted,Party,Vintage,Long,N/A,Elegant,152.63,4.0,Pear,1
+582,Bag 582,Female,Accessories,Bag,Uniqlo,Yellow,Leather,Slim,Work,Sporty,N/A,N/A,Casual,65.77,4.3,Apple,1
+583,Cardigan 583,Female,Outerwear,Cardigan,H&M,White,Cotton,Fitted,Casual,Sporty,N/A,N/A,Elegant,155.56,4.5,Hourglass,0
+584,Bag 584,Female,Accessories,Bag,Cos,Pink,Viscose,Slim,Work,Sporty,N/A,N/A,Trendy,39.71,3.4,Apple,1
+585,T-shirt 585,Female,Tops,T-shirt,Arket,Yellow,Wool,Regular,Work,Bohemian,Short,N/A,Comfortable,170.91,4.4,Apple,1
+586,Shorts 586,Female,Bottoms,Shorts,Zara,Brown,Linen,Regular,Casual,Classic,N/A,Short,Comfortable,193.29,4.3,Hourglass,1
+587,Boots 587,Female,Shoes,Boots,Cos,Brown,Linen,Fitted,Formal,Trendy,N/A,N/A,Elegant,138.87,4.6,Pear,1
+588,Jacket 588,Female,Outerwear,Jacket,Zara,Black,Denim,Slim,Work,Minimalist,N/A,N/A,Casual,124.36,3.3,Pear,1
+589,Jewelry 589,Female,Accessories,Jewelry,Gap,Brown,Wool,Slim,Formal,Bohemian,N/A,N/A,Trendy,110.11,4.8,Hourglass,1
+590,Evening Dress 590,Female,Dresses,Evening Dress,Arket,Purple,Polyester,Loose,Casual,Trendy,N/A,Long,Trendy,100.63,3.8,Pear,0
+591,Jeans 591,Female,Bottoms,Jeans,H&M,White,Viscose,Loose,Party,Minimalist,N/A,Long,Casual,181.25,3.2,Rectangle,0
+592,Cardigan 592,Female,Outerwear,Cardigan,H&M,Green,Silk,Oversized,Work,Classic,N/A,N/A,Trendy,53.89,3.6,Pear,1
+593,Blouse 593,Female,Tops,Blouse,Uniqlo,Black,Wool,Loose,Party,Vintage,3/4,N/A,Casual,37.57,3.3,Hourglass,0
+594,Trousers 594,Female,Bottoms,Trousers,Asos,Purple,Polyester,Regular,Work,Minimalist,N/A,Long,Comfortable,67.9,3.1,Apple,1
+595,Blazer 595,Female,Outerwear,Blazer,Uniqlo,Purple,Viscose,Slim,Work,Trendy,N/A,N/A,Trendy,21.23,3.9,Apple,1
+596,Skirt 596,Female,Bottoms,Skirt,Gap,White,Denim,Slim,Party,Bohemian,N/A,Short,Elegant,88.91,4.3,Rectangle,0
+597,Blazer 597,Female,Outerwear,Blazer,Mango,Black,Polyester,Regular,Formal,Bohemian,N/A,N/A,Casual,191.51,3.5,Apple,0
+598,Coat 598,Female,Outerwear,Coat,Zara,Purple,Wool,Fitted,Formal,Sporty,N/A,N/A,Casual,66.29,4.4,Apple,1
+599,Coat 599,Female,Outerwear,Coat,H&M,Purple,Cotton,Oversized,Party,Sporty,N/A,N/A,Comfortable,92.94,4.2,Hourglass,0
+600,Trousers 600,Female,Bottoms,Trousers,H&M,Red,Polyester,Slim,Casual,Sporty,N/A,Short,Trendy,94.47,4.4,Hourglass,1
+601,Coat 601,Female,Outerwear,Coat,Gap,Green,Linen,Fitted,Work,Classic,N/A,N/A,Elegant,49.47,3.6,Pear,0
+602,Boots 602,Female,Shoes,Boots,H&M,Purple,Wool,Slim,Formal,Trendy,N/A,N/A,Elegant,95.41,4.0,Rectangle,0
+603,Blazer 603,Female,Outerwear,Blazer,Arket,Pink,Cotton,Regular,Work,Sporty,N/A,N/A,Casual,138.43,4.5,Rectangle,1
+604,Leggings 604,Female,Bottoms,Leggings,Cos,Green,Polyester,Regular,Sport,Trendy,N/A,Long,Comfortable,85.02,4.3,Rectangle,0
+605,Scarf 605,Female,Accessories,Scarf,Uniqlo,Blue,Polyester,Slim,Work,Sporty,N/A,N/A,Comfortable,90.25,4.8,Hourglass,1
+606,Skirt 606,Female,Bottoms,Skirt,Arket,White,Polyester,Regular,Work,Minimalist,N/A,Medium,Trendy,177.24,3.5,Pear,1
+607,Flats 607,Female,Shoes,Flats,Cos,Yellow,Polyester,Slim,Casual,Bohemian,N/A,N/A,Trendy,149.13,4.3,Rectangle,1
+608,Maxi Dress 608,Female,Dresses,Maxi Dress,Uniqlo,Yellow,Leather,Regular,Party,Sporty,N/A,Long,Trendy,55.93,4.5,Hourglass,1
+609,Casual Dress 609,Female,Dresses,Casual Dress,Uniqlo,Black,Viscose,Regular,Sport,Vintage,N/A,Medium,Trendy,32.48,4.2,Apple,0
+610,Flats 610,Female,Shoes,Flats,Zara,Pink,Cotton,Loose,Formal,Trendy,N/A,N/A,Casual,132.82,3.7,Rectangle,1
+611,T-shirt 611,Female,Tops,T-shirt,Cos,White,Cotton,Regular,Formal,Trendy,Sleeveless,N/A,Casual,108.63,3.4,Rectangle,0
+612,Trousers 612,Female,Bottoms,Trousers,Arket,Blue,Linen,Loose,Formal,Classic,N/A,Short,Casual,100.44,4.6,Rectangle,0
+613,Coat 613,Female,Outerwear,Coat,Zara,White,Denim,Regular,Formal,Bohemian,N/A,N/A,Elegant,88.77,3.1,Rectangle,1
+614,Tank Top 614,Female,Tops,Tank Top,Uniqlo,White,Viscose,Slim,Sport,Minimalist,Short,N/A,Comfortable,64.18,4.4,Apple,1
+615,Blazer 615,Female,Outerwear,Blazer,Mango,White,Silk,Fitted,Casual,Trendy,N/A,N/A,Casual,64.69,5.0,Rectangle,1
+616,Maxi Dress 616,Female,Dresses,Maxi Dress,H&M,Blue,Leather,Oversized,Formal,Classic,N/A,Long,Trendy,178.29,4.9,Hourglass,0
+617,Skirt 617,Female,Bottoms,Skirt,Asos,Brown,Wool,Loose,Formal,Sporty,N/A,Short,Trendy,28.07,4.2,Pear,1
+618,Scarf 618,Female,Accessories,Scarf,Mango,Purple,Cotton,Fitted,Party,Trendy,N/A,N/A,Comfortable,93.16,4.5,Hourglass,0
+619,Tank Top 619,Female,Tops,Tank Top,Asos,Brown,Silk,Loose,Sport,Minimalist,Long,N/A,Trendy,117.56,4.9,Apple,0
+620,Casual Dress 620,Female,Dresses,Casual Dress,Uniqlo,Black,Polyester,Slim,Work,Bohemian,N/A,Long,Comfortable,45.75,3.0,Apple,0
+621,Leggings 621,Female,Bottoms,Leggings,Mango,Brown,Wool,Oversized,Work,Vintage,N/A,Short,Trendy,109.81,3.1,Pear,0
+622,Blouse 622,Female,Tops,Blouse,Cos,Purple,Cotton,Loose,Casual,Classic,Sleeveless,N/A,Casual,177.03,4.2,Apple,0
+623,Mini Dress 623,Female,Dresses,Mini Dress,Cos,Green,Polyester,Fitted,Casual,Sporty,N/A,Long,Trendy,196.21,4.0,Hourglass,1
+624,Blouse 624,Female,Tops,Blouse,Gap,White,Silk,Oversized,Work,Vintage,Long,N/A,Comfortable,193.36,4.8,Pear,0
+625,Jacket 625,Female,Outerwear,Jacket,Asos,White,Viscose,Regular,Work,Minimalist,N/A,N/A,Comfortable,182.52,4.4,Apple,1
+626,Jewelry 626,Female,Accessories,Jewelry,Zara,Brown,Leather,Regular,Casual,Trendy,N/A,N/A,Comfortable,95.22,3.1,Rectangle,1
+627,Trousers 627,Female,Bottoms,Trousers,Mango,Pink,Wool,Slim,Casual,Classic,N/A,Short,Casual,105.42,3.7,Pear,1
+628,Coat 628,Female,Outerwear,Coat,Uniqlo,Green,Viscose,Fitted,Formal,Sporty,N/A,N/A,Elegant,29.98,4.1,Apple,1
+629,Heels 629,Female,Shoes,Heels,Zara,Blue,Denim,Loose,Work,Trendy,N/A,N/A,Trendy,120.34,5.0,Hourglass,1
+630,Mini Dress 630,Female,Dresses,Mini Dress,H&M,Black,Leather,Loose,Formal,Sporty,N/A,Long,Casual,141.03,3.7,Hourglass,0
+631,Tank Top 631,Female,Tops,Tank Top,Gap,Purple,Polyester,Slim,Sport,Vintage,Short,N/A,Elegant,95.41,4.6,Apple,1
+632,Heels 632,Female,Shoes,Heels,Mango,White,Viscose,Fitted,Formal,Classic,N/A,N/A,Elegant,143.0,3.4,Rectangle,1
+633,Maxi Dress 633,Female,Dresses,Maxi Dress,Mango,Brown,Leather,Slim,Sport,Trendy,N/A,Short,Comfortable,195.77,3.8,Hourglass,0
+634,Belt 634,Female,Accessories,Belt,Mango,Brown,Cotton,Oversized,Party,Minimalist,N/A,N/A,Elegant,140.97,3.1,Apple,0
+635,Maxi Dress 635,Female,Dresses,Maxi Dress,Uniqlo,Black,Leather,Oversized,Party,Minimalist,N/A,Long,Comfortable,140.05,3.4,Apple,1
+636,Shorts 636,Female,Bottoms,Shorts,H&M,Red,Viscose,Oversized,Sport,Sporty,N/A,Medium,Elegant,134.73,4.6,Rectangle,1
+637,Skirt 637,Female,Bottoms,Skirt,Asos,Green,Polyester,Regular,Formal,Bohemian,N/A,Short,Comfortable,51.48,4.3,Rectangle,0
+638,Jewelry 638,Female,Accessories,Jewelry,Gap,Pink,Cotton,Fitted,Formal,Bohemian,N/A,N/A,Comfortable,44.49,4.7,Hourglass,1
+639,Leggings 639,Female,Bottoms,Leggings,Mango,Red,Silk,Slim,Casual,Bohemian,N/A,Long,Casual,136.92,3.6,Hourglass,1
+640,Tank Top 640,Female,Tops,Tank Top,Arket,White,Linen,Loose,Sport,Minimalist,3/4,N/A,Casual,79.7,4.4,Apple,0
+641,Jewelry 641,Female,Accessories,Jewelry,Cos,Black,Leather,Loose,Party,Trendy,N/A,N/A,Trendy,145.54,4.3,Pear,1
+642,Evening Dress 642,Female,Dresses,Evening Dress,Cos,Yellow,Cotton,Regular,Sport,Minimalist,N/A,Short,Comfortable,33.05,4.4,Rectangle,1
+643,Evening Dress 643,Female,Dresses,Evening Dress,H&M,Blue,Silk,Fitted,Formal,Minimalist,N/A,Long,Elegant,76.8,4.6,Hourglass,1
+644,Sneakers 644,Female,Shoes,Sneakers,Asos,Red,Denim,Oversized,Work,Classic,N/A,N/A,Casual,68.23,4.0,Rectangle,1
+645,Shirt 645,Female,Tops,Shirt,H&M,Pink,Viscose,Oversized,Sport,Sporty,Short,N/A,Elegant,192.06,3.1,Hourglass,1
+646,Jewelry 646,Female,Accessories,Jewelry,Mango,Blue,Silk,Regular,Formal,Minimalist,N/A,N/A,Comfortable,135.96,4.3,Rectangle,1
+647,Boots 647,Female,Shoes,Boots,Cos,White,Polyester,Loose,Formal,Classic,N/A,N/A,Trendy,94.73,3.3,Apple,1
+648,Coat 648,Female,Outerwear,Coat,Gap,Purple,Denim,Loose,Formal,Minimalist,N/A,N/A,Comfortable,26.7,4.8,Rectangle,1
+649,Blouse 649,Female,Tops,Blouse,Uniqlo,Grey,Denim,Fitted,Casual,Trendy,Sleeveless,N/A,Trendy,110.16,5.0,Rectangle,1
+650,Jacket 650,Female,Outerwear,Jacket,Uniqlo,White,Cotton,Regular,Work,Classic,N/A,N/A,Elegant,126.36,4.3,Apple,1
+651,Sweater 651,Female,Tops,Sweater,Arket,Yellow,Wool,Loose,Party,Classic,Sleeveless,N/A,Trendy,57.35,4.1,Apple,0
+652,Blouse 652,Female,Tops,Blouse,H&M,Purple,Leather,Loose,Formal,Vintage,Long,N/A,Trendy,145.7,3.6,Pear,0
+653,Skirt 653,Female,Bottoms,Skirt,Asos,Yellow,Viscose,Loose,Party,Classic,N/A,Medium,Elegant,121.81,4.0,Hourglass,1
+654,Blazer 654,Female,Outerwear,Blazer,Zara,Black,Viscose,Oversized,Work,Classic,N/A,N/A,Casual,188.01,4.4,Apple,1
+655,Heels 655,Female,Shoes,Heels,Cos,Yellow,Denim,Slim,Work,Classic,N/A,N/A,Trendy,84.7,3.2,Pear,1
+656,Tank Top 656,Female,Tops,Tank Top,Uniqlo,Brown,Cotton,Slim,Casual,Classic,Sleeveless,N/A,Elegant,116.86,4.0,Pear,0
+657,Sweater 657,Female,Tops,Sweater,Mango,Yellow,Denim,Fitted,Sport,Sporty,Sleeveless,N/A,Comfortable,95.19,3.1,Pear,1
+658,Blouse 658,Female,Tops,Blouse,Mango,Pink,Silk,Loose,Formal,Sporty,3/4,N/A,Elegant,117.3,3.9,Apple,1
+659,Jacket 659,Female,Outerwear,Jacket,Asos,Black,Polyester,Fitted,Work,Trendy,N/A,N/A,Trendy,164.14,4.3,Hourglass,1
+660,Coat 660,Female,Outerwear,Coat,Gap,Green,Cotton,Loose,Casual,Vintage,N/A,N/A,Comfortable,153.44,4.7,Hourglass,0
+661,Bag 661,Female,Accessories,Bag,Mango,Purple,Denim,Loose,Party,Sporty,N/A,N/A,Casual,67.9,4.7,Pear,0
+662,Sweater 662,Female,Tops,Sweater,Uniqlo,Black,Linen,Slim,Formal,Minimalist,3/4,N/A,Elegant,109.67,3.7,Rectangle,1
+663,Sneakers 663,Female,Shoes,Sneakers,Asos,White,Silk,Slim,Party,Sporty,N/A,N/A,Elegant,112.18,4.9,Pear,0
+664,Cardigan 664,Female,Outerwear,Cardigan,Arket,Black,Viscose,Slim,Formal,Minimalist,N/A,N/A,Trendy,184.77,4.5,Hourglass,0
+665,Blazer 665,Female,Outerwear,Blazer,Gap,Blue,Polyester,Slim,Work,Trendy,N/A,N/A,Trendy,158.03,3.5,Pear,0
+666,Evening Dress 666,Female,Dresses,Evening Dress,Asos,Purple,Silk,Fitted,Sport,Sporty,N/A,Long,Trendy,119.49,3.2,Rectangle,1
+667,Belt 667,Female,Accessories,Belt,Cos,Yellow,Denim,Oversized,Party,Sporty,N/A,N/A,Comfortable,45.92,5.0,Pear,1
+668,Evening Dress 668,Female,Dresses,Evening Dress,Gap,White,Polyester,Regular,Casual,Sporty,N/A,Medium,Comfortable,183.2,3.4,Apple,1
+669,Evening Dress 669,Female,Dresses,Evening Dress,Gap,White,Cotton,Oversized,Sport,Sporty,N/A,Short,Comfortable,68.25,4.6,Pear,1
+670,Maxi Dress 670,Female,Dresses,Maxi Dress,Cos,Black,Silk,Regular,Party,Sporty,N/A,Medium,Comfortable,118.47,4.3,Hourglass,1
+671,Jewelry 671,Female,Accessories,Jewelry,Mango,Yellow,Denim,Loose,Formal,Vintage,N/A,N/A,Comfortable,93.05,4.9,Hourglass,1
+672,Shorts 672,Female,Bottoms,Shorts,Asos,Pink,Leather,Slim,Casual,Minimalist,N/A,Short,Elegant,147.08,3.5,Apple,1
+673,Flats 673,Female,Shoes,Flats,Asos,Pink,Cotton,Regular,Casual,Vintage,N/A,N/A,Elegant,129.38,5.0,Hourglass,0
+674,Blazer 674,Female,Outerwear,Blazer,Arket,Red,Silk,Oversized,Casual,Vintage,N/A,N/A,Comfortable,82.8,4.8,Hourglass,1
+675,Coat 675,Female,Outerwear,Coat,Arket,White,Viscose,Slim,Party,Trendy,N/A,N/A,Comfortable,132.92,3.9,Apple,0
+676,Sneakers 676,Female,Shoes,Sneakers,Zara,Green,Silk,Oversized,Party,Sporty,N/A,N/A,Trendy,171.49,4.1,Pear,0
+677,Bag 677,Female,Accessories,Bag,H&M,Pink,Cotton,Loose,Party,Vintage,N/A,N/A,Comfortable,102.79,4.2,Pear,1
+678,Shirt 678,Female,Tops,Shirt,Mango,Pink,Cotton,Slim,Casual,Classic,Sleeveless,N/A,Elegant,46.0,3.9,Apple,1
+679,Flats 679,Female,Shoes,Flats,Zara,Red,Denim,Regular,Casual,Sporty,N/A,N/A,Comfortable,85.93,3.1,Apple,0
+680,Leggings 680,Female,Bottoms,Leggings,Zara,Grey,Wool,Slim,Formal,Sporty,N/A,Short,Trendy,84.11,4.4,Apple,1
+681,Blouse 681,Female,Tops,Blouse,Arket,Pink,Silk,Slim,Sport,Classic,Short,N/A,Elegant,147.22,4.8,Hourglass,1
+682,Casual Dress 682,Female,Dresses,Casual Dress,Uniqlo,Black,Polyester,Oversized,Formal,Trendy,N/A,Medium,Elegant,81.14,4.4,Apple,0
+683,Casual Dress 683,Female,Dresses,Casual Dress,Asos,Yellow,Denim,Loose,Casual,Sporty,N/A,Long,Trendy,183.63,3.1,Hourglass,1
+684,T-shirt 684,Female,Tops,T-shirt,Mango,Purple,Viscose,Oversized,Party,Classic,Short,N/A,Elegant,41.01,3.3,Pear,1
+685,Blazer 685,Female,Outerwear,Blazer,Arket,Pink,Denim,Regular,Casual,Vintage,N/A,N/A,Casual,26.54,3.2,Pear,1
+686,Shirt 686,Female,Tops,Shirt,Arket,Brown,Leather,Loose,Work,Sporty,Long,N/A,Comfortable,117.35,4.6,Hourglass,0
+687,Scarf 687,Female,Accessories,Scarf,Gap,Brown,Polyester,Loose,Sport,Minimalist,N/A,N/A,Comfortable,139.84,4.0,Pear,0
+688,Shirt 688,Female,Tops,Shirt,Zara,Brown,Silk,Regular,Party,Bohemian,Sleeveless,N/A,Elegant,181.05,3.5,Rectangle,0
+689,Coat 689,Female,Outerwear,Coat,Cos,Purple,Polyester,Regular,Formal,Trendy,N/A,N/A,Trendy,93.57,3.9,Hourglass,1
+690,Trousers 690,Female,Bottoms,Trousers,Mango,Black,Polyester,Slim,Party,Trendy,N/A,Short,Trendy,163.27,3.6,Hourglass,1
+691,Jewelry 691,Female,Accessories,Jewelry,H&M,Black,Linen,Slim,Sport,Vintage,N/A,N/A,Comfortable,31.39,3.3,Apple,1
+692,Flats 692,Female,Shoes,Flats,Cos,Brown,Polyester,Slim,Casual,Bohemian,N/A,N/A,Comfortable,23.18,4.0,Apple,0
+693,Shorts 693,Female,Bottoms,Shorts,Mango,Blue,Silk,Regular,Party,Trendy,N/A,Medium,Trendy,141.87,4.6,Hourglass,1
+694,Skirt 694,Female,Bottoms,Skirt,Zara,Yellow,Wool,Regular,Formal,Trendy,N/A,Short,Elegant,24.47,3.0,Rectangle,1
+695,Jeans 695,Female,Bottoms,Jeans,Zara,Purple,Silk,Fitted,Party,Minimalist,N/A,Short,Trendy,109.68,3.9,Pear,1
+696,Maxi Dress 696,Female,Dresses,Maxi Dress,Zara,Grey,Denim,Fitted,Casual,Bohemian,N/A,Short,Comfortable,168.96,3.9,Apple,1
+697,Belt 697,Female,Accessories,Belt,Asos,Black,Polyester,Oversized,Sport,Trendy,N/A,N/A,Comfortable,188.02,3.7,Hourglass,1
+698,Sneakers 698,Female,Shoes,Sneakers,Mango,White,Wool,Loose,Formal,Classic,N/A,N/A,Elegant,40.38,4.1,Apple,1
+699,Jeans 699,Female,Bottoms,Jeans,H&M,Green,Cotton,Oversized,Party,Classic,N/A,Short,Casual,40.55,4.0,Rectangle,0
+700,Jacket 700,Female,Outerwear,Jacket,Uniqlo,Purple,Linen,Regular,Casual,Minimalist,N/A,N/A,Casual,70.48,3.3,Pear,0
+701,Jeans 701,Female,Bottoms,Jeans,Cos,Brown,Linen,Oversized,Sport,Vintage,N/A,Long,Trendy,79.09,3.2,Hourglass,1
+702,Jewelry 702,Female,Accessories,Jewelry,Asos,Blue,Leather,Regular,Work,Vintage,N/A,N/A,Comfortable,198.07,3.1,Pear,1
+703,Sneakers 703,Female,Shoes,Sneakers,Arket,Red,Silk,Fitted,Sport,Trendy,N/A,N/A,Comfortable,188.97,4.6,Hourglass,1
+704,Heels 704,Female,Shoes,Heels,Cos,Red,Cotton,Fitted,Casual,Vintage,N/A,N/A,Trendy,66.76,3.5,Rectangle,1
+705,Casual Dress 705,Female,Dresses,Casual Dress,Zara,White,Wool,Loose,Sport,Trendy,N/A,Long,Casual,97.99,4.6,Rectangle,1
+706,Sneakers 706,Female,Shoes,Sneakers,Uniqlo,White,Wool,Slim,Party,Minimalist,N/A,N/A,Trendy,105.89,3.3,Hourglass,1
+707,Jeans 707,Female,Bottoms,Jeans,Uniqlo,Purple,Linen,Oversized,Formal,Trendy,N/A,Long,Elegant,193.84,3.4,Pear,0
+708,Shorts 708,Female,Bottoms,Shorts,Zara,Green,Leather,Regular,Work,Vintage,N/A,Medium,Elegant,85.4,3.8,Pear,1
+709,Boots 709,Female,Shoes,Boots,Gap,Red,Wool,Regular,Casual,Trendy,N/A,N/A,Elegant,154.14,4.0,Pear,0
+710,Shorts 710,Female,Bottoms,Shorts,Mango,Grey,Linen,Oversized,Formal,Classic,N/A,Long,Casual,128.44,3.2,Apple,1
+711,Bag 711,Female,Accessories,Bag,Asos,Pink,Polyester,Slim,Party,Trendy,N/A,N/A,Elegant,115.82,3.6,Apple,1
+712,Jeans 712,Female,Bottoms,Jeans,Gap,Blue,Cotton,Fitted,Work,Sporty,N/A,Medium,Trendy,71.28,4.0,Pear,0
+713,Shorts 713,Female,Bottoms,Shorts,Mango,Purple,Cotton,Slim,Formal,Minimalist,N/A,Long,Elegant,189.78,4.9,Pear,0
+714,Tank Top 714,Female,Tops,Tank Top,H&M,Purple,Denim,Fitted,Formal,Minimalist,Sleeveless,N/A,Elegant,108.51,4.8,Pear,0
+715,Trousers 715,Female,Bottoms,Trousers,Cos,Purple,Viscose,Fitted,Party,Minimalist,N/A,Long,Comfortable,67.25,3.1,Apple,0
+716,Scarf 716,Female,Accessories,Scarf,Zara,Green,Silk,Fitted,Party,Minimalist,N/A,N/A,Comfortable,136.72,3.8,Hourglass,1
+717,Mini Dress 717,Female,Dresses,Mini Dress,Asos,Grey,Viscose,Oversized,Party,Vintage,N/A,Long,Casual,138.11,3.8,Apple,1
+718,Trousers 718,Female,Bottoms,Trousers,Mango,Pink,Silk,Regular,Party,Bohemian,N/A,Short,Casual,28.88,4.1,Pear,1
+719,Bag 719,Female,Accessories,Bag,H&M,Purple,Cotton,Fitted,Sport,Classic,N/A,N/A,Casual,178.8,3.3,Pear,1
+720,Jeans 720,Female,Bottoms,Jeans,Asos,Yellow,Silk,Loose,Work,Minimalist,N/A,Medium,Trendy,94.46,3.6,Pear,1
+721,Evening Dress 721,Female,Dresses,Evening Dress,Zara,White,Viscose,Oversized,Casual,Vintage,N/A,Medium,Comfortable,104.75,3.4,Pear,1
+722,Jewelry 722,Female,Accessories,Jewelry,Zara,Grey,Silk,Loose,Work,Sporty,N/A,N/A,Casual,83.64,3.3,Rectangle,0
+723,Jacket 723,Female,Outerwear,Jacket,Asos,Purple,Linen,Slim,Formal,Classic,N/A,N/A,Comfortable,177.93,3.1,Hourglass,0
+724,Flats 724,Female,Shoes,Flats,Mango,Black,Linen,Loose,Sport,Trendy,N/A,N/A,Comfortable,140.07,4.8,Apple,1
+725,Tank Top 725,Female,Tops,Tank Top,Zara,Black,Wool,Loose,Casual,Vintage,Sleeveless,N/A,Comfortable,170.46,3.2,Pear,0
+726,Casual Dress 726,Female,Dresses,Casual Dress,H&M,Purple,Viscose,Regular,Formal,Bohemian,N/A,Short,Trendy,63.44,3.2,Rectangle,1
+727,Sweater 727,Female,Tops,Sweater,Zara,White,Viscose,Loose,Casual,Vintage,3/4,N/A,Comfortable,108.8,3.1,Pear,1
+728,Blazer 728,Female,Outerwear,Blazer,Asos,Purple,Polyester,Oversized,Sport,Sporty,N/A,N/A,Casual,101.76,4.7,Pear,0
+729,Cardigan 729,Female,Outerwear,Cardigan,Mango,Red,Cotton,Oversized,Work,Classic,N/A,N/A,Comfortable,136.29,3.3,Pear,0
+730,Mini Dress 730,Female,Dresses,Mini Dress,Asos,Black,Linen,Slim,Casual,Classic,N/A,Long,Trendy,169.3,3.6,Rectangle,1
+731,Belt 731,Female,Accessories,Belt,H&M,Black,Polyester,Slim,Formal,Trendy,N/A,N/A,Casual,189.8,4.0,Hourglass,1
+732,Flats 732,Female,Shoes,Flats,Arket,Pink,Viscose,Loose,Formal,Trendy,N/A,N/A,Comfortable,186.41,4.0,Hourglass,1
+733,Coat 733,Female,Outerwear,Coat,Arket,Green,Polyester,Fitted,Casual,Minimalist,N/A,N/A,Trendy,185.81,4.7,Pear,1
+734,Blazer 734,Female,Outerwear,Blazer,Mango,White,Silk,Loose,Work,Bohemian,N/A,N/A,Comfortable,70.94,3.1,Rectangle,0
+735,Cardigan 735,Female,Outerwear,Cardigan,Gap,Black,Cotton,Oversized,Formal,Vintage,N/A,N/A,Elegant,170.9,4.3,Rectangle,1
+736,Jacket 736,Female,Outerwear,Jacket,Cos,Pink,Polyester,Oversized,Formal,Classic,N/A,N/A,Elegant,115.05,4.9,Hourglass,1
+737,Evening Dress 737,Female,Dresses,Evening Dress,Uniqlo,Green,Silk,Fitted,Sport,Minimalist,N/A,Long,Casual,21.94,4.4,Rectangle,1
+738,Flats 738,Female,Shoes,Flats,Gap,Grey,Leather,Loose,Formal,Trendy,N/A,N/A,Elegant,157.82,3.1,Apple,1
+739,Evening Dress 739,Female,Dresses,Evening Dress,Arket,White,Polyester,Regular,Party,Classic,N/A,Short,Casual,197.14,4.5,Pear,1
+740,Shirt 740,Female,Tops,Shirt,Asos,Red,Polyester,Slim,Party,Sporty,Long,N/A,Casual,33.89,3.6,Rectangle,0
+741,Heels 741,Female,Shoes,Heels,H&M,Blue,Denim,Oversized,Casual,Vintage,N/A,N/A,Trendy,151.38,3.8,Hourglass,1
+742,Casual Dress 742,Female,Dresses,Casual Dress,Asos,Green,Leather,Loose,Sport,Trendy,N/A,Short,Casual,167.21,3.7,Apple,1
+743,Mini Dress 743,Female,Dresses,Mini Dress,H&M,Yellow,Polyester,Oversized,Sport,Trendy,N/A,Short,Casual,196.66,3.3,Rectangle,1
+744,Jeans 744,Female,Bottoms,Jeans,Arket,Blue,Viscose,Regular,Casual,Classic,N/A,Short,Elegant,128.91,4.1,Apple,1
+745,Shirt 745,Female,Tops,Shirt,Asos,Pink,Denim,Oversized,Casual,Vintage,Sleeveless,N/A,Comfortable,187.84,4.9,Hourglass,1
+746,Jeans 746,Female,Bottoms,Jeans,Zara,Blue,Linen,Fitted,Party,Minimalist,N/A,Medium,Comfortable,102.14,3.3,Hourglass,0
+747,Belt 747,Female,Accessories,Belt,Zara,Red,Denim,Loose,Work,Classic,N/A,N/A,Casual,188.79,4.8,Apple,1
+748,Boots 748,Female,Shoes,Boots,Gap,Brown,Linen,Oversized,Work,Classic,N/A,N/A,Elegant,39.8,4.9,Pear,1
+749,Shirt 749,Female,Tops,Shirt,Arket,Brown,Cotton,Loose,Sport,Minimalist,Short,N/A,Comfortable,145.26,3.3,Apple,1
+750,Jewelry 750,Female,Accessories,Jewelry,Asos,Pink,Silk,Regular,Party,Vintage,N/A,N/A,Elegant,30.08,4.0,Rectangle,0
+751,Jacket 751,Female,Outerwear,Jacket,Zara,Black,Denim,Regular,Party,Trendy,N/A,N/A,Comfortable,119.42,3.1,Rectangle,1
+752,Sneakers 752,Female,Shoes,Sneakers,Zara,Grey,Cotton,Fitted,Work,Bohemian,N/A,N/A,Elegant,100.63,3.9,Pear,1
+753,Cardigan 753,Female,Outerwear,Cardigan,H&M,Pink,Polyester,Regular,Formal,Classic,N/A,N/A,Elegant,97.69,4.5,Apple,1
+754,Bag 754,Female,Accessories,Bag,H&M,Black,Wool,Slim,Casual,Classic,N/A,N/A,Trendy,71.03,4.9,Apple,1
+755,Bag 755,Female,Accessories,Bag,Zara,Purple,Cotton,Regular,Formal,Bohemian,N/A,N/A,Casual,137.57,3.7,Pear,1
+756,Sweater 756,Female,Tops,Sweater,Cos,Red,Wool,Slim,Casual,Minimalist,3/4,N/A,Trendy,66.2,4.4,Pear,1
+757,Leggings 757,Female,Bottoms,Leggings,Cos,Brown,Viscose,Slim,Party,Minimalist,N/A,Medium,Trendy,198.08,3.1,Pear,0
+758,Sweater 758,Female,Tops,Sweater,Zara,Purple,Silk,Fitted,Party,Bohemian,Long,N/A,Elegant,139.09,3.5,Hourglass,1
+759,Tank Top 759,Female,Tops,Tank Top,Mango,Blue,Wool,Fitted,Work,Trendy,3/4,N/A,Comfortable,185.96,3.4,Apple,1
+760,Cardigan 760,Female,Outerwear,Cardigan,Cos,Grey,Viscose,Slim,Work,Bohemian,N/A,N/A,Elegant,42.13,4.2,Apple,1
+761,Maxi Dress 761,Female,Dresses,Maxi Dress,Mango,Black,Denim,Oversized,Work,Trendy,N/A,Short,Trendy,142.18,3.4,Pear,0
+762,Shorts 762,Female,Bottoms,Shorts,Zara,Red,Denim,Fitted,Formal,Classic,N/A,Medium,Casual,108.78,4.2,Apple,0
+763,Evening Dress 763,Female,Dresses,Evening Dress,H&M,Yellow,Denim,Regular,Work,Classic,N/A,Short,Comfortable,49.45,3.7,Apple,1
+764,Tank Top 764,Female,Tops,Tank Top,Mango,Grey,Leather,Regular,Work,Trendy,Long,N/A,Elegant,78.58,3.2,Hourglass,0
+765,Jewelry 765,Female,Accessories,Jewelry,Arket,Green,Denim,Loose,Casual,Bohemian,N/A,N/A,Elegant,143.48,3.5,Pear,1
+766,Blazer 766,Female,Outerwear,Blazer,Cos,Grey,Linen,Fitted,Party,Minimalist,N/A,N/A,Comfortable,140.53,4.9,Rectangle,0
+767,Shorts 767,Female,Bottoms,Shorts,Arket,Black,Wool,Loose,Work,Minimalist,N/A,Medium,Comfortable,74.86,3.4,Hourglass,0
+768,Flats 768,Female,Shoes,Flats,H&M,Green,Silk,Loose,Work,Minimalist,N/A,N/A,Comfortable,38.11,3.6,Rectangle,1
+769,Jeans 769,Female,Bottoms,Jeans,Uniqlo,Green,Polyester,Loose,Sport,Classic,N/A,Long,Comfortable,57.93,3.5,Apple,0
+770,Heels 770,Female,Shoes,Heels,H&M,Red,Cotton,Regular,Party,Classic,N/A,N/A,Elegant,158.98,4.7,Apple,0
+771,Sneakers 771,Female,Shoes,Sneakers,Uniqlo,Green,Polyester,Slim,Formal,Bohemian,N/A,N/A,Elegant,128.72,4.7,Rectangle,0
+772,Casual Dress 772,Female,Dresses,Casual Dress,Gap,Grey,Denim,Slim,Casual,Classic,N/A,Long,Elegant,182.26,4.1,Pear,1
+773,Evening Dress 773,Female,Dresses,Evening Dress,Arket,Black,Cotton,Fitted,Work,Sporty,N/A,Long,Trendy,23.61,4.2,Apple,1
+774,Trousers 774,Female,Bottoms,Trousers,Zara,Blue,Denim,Regular,Sport,Trendy,N/A,Short,Trendy,34.59,4.4,Apple,1
+775,Shirt 775,Female,Tops,Shirt,Asos,Blue,Wool,Oversized,Work,Vintage,Sleeveless,N/A,Elegant,68.91,3.4,Apple,0
+776,Sneakers 776,Female,Shoes,Sneakers,Gap,Yellow,Viscose,Oversized,Sport,Trendy,N/A,N/A,Casual,42.52,3.3,Pear,0
+777,Sweater 777,Female,Tops,Sweater,Arket,Grey,Leather,Regular,Casual,Classic,3/4,N/A,Trendy,60.39,4.0,Hourglass,0
+778,Shorts 778,Female,Bottoms,Shorts,H&M,Black,Polyester,Slim,Party,Minimalist,N/A,Long,Elegant,111.05,4.1,Hourglass,1
+779,Boots 779,Female,Shoes,Boots,H&M,Black,Polyester,Slim,Work,Trendy,N/A,N/A,Comfortable,69.0,3.8,Apple,0
+780,Casual Dress 780,Female,Dresses,Casual Dress,Asos,Green,Viscose,Oversized,Formal,Vintage,N/A,Short,Casual,54.54,3.1,Pear,1
+781,Blouse 781,Female,Tops,Blouse,Mango,Grey,Cotton,Oversized,Casual,Sporty,3/4,N/A,Elegant,128.67,3.2,Pear,1
+782,Cardigan 782,Female,Outerwear,Cardigan,Asos,Black,Viscose,Fitted,Work,Classic,N/A,N/A,Casual,117.66,3.5,Hourglass,1
+783,Scarf 783,Female,Accessories,Scarf,Mango,Pink,Cotton,Fitted,Sport,Bohemian,N/A,N/A,Trendy,169.8,3.5,Hourglass,0
+784,Mini Dress 784,Female,Dresses,Mini Dress,Gap,Yellow,Linen,Slim,Formal,Sporty,N/A,Long,Trendy,148.59,4.8,Hourglass,1
+785,Casual Dress 785,Female,Dresses,Casual Dress,Cos,Purple,Cotton,Slim,Party,Classic,N/A,Short,Casual,95.14,4.5,Rectangle,1
+786,Coat 786,Female,Outerwear,Coat,Zara,Pink,Wool,Loose,Formal,Classic,N/A,N/A,Elegant,179.65,4.6,Hourglass,0
+787,Blouse 787,Female,Tops,Blouse,Mango,Pink,Leather,Loose,Formal,Trendy,Short,N/A,Comfortable,182.73,3.6,Apple,1
+788,Bag 788,Female,Accessories,Bag,Arket,Green,Viscose,Slim,Party,Minimalist,N/A,N/A,Casual,77.7,4.5,Hourglass,1
+789,Flats 789,Female,Shoes,Flats,Asos,Green,Silk,Slim,Party,Bohemian,N/A,N/A,Casual,112.42,4.3,Hourglass,0
+790,Trousers 790,Female,Bottoms,Trousers,Mango,Pink,Denim,Oversized,Work,Classic,N/A,Medium,Elegant,197.05,4.3,Rectangle,1
+791,Leggings 791,Female,Bottoms,Leggings,Mango,Pink,Denim,Regular,Casual,Vintage,N/A,Short,Elegant,84.04,3.4,Pear,1
+792,Jewelry 792,Female,Accessories,Jewelry,Zara,Purple,Silk,Regular,Formal,Vintage,N/A,N/A,Comfortable,33.18,4.6,Rectangle,1
+793,Cardigan 793,Female,Outerwear,Cardigan,Mango,Purple,Denim,Fitted,Work,Classic,N/A,N/A,Elegant,84.35,3.6,Hourglass,1
+794,Leggings 794,Female,Bottoms,Leggings,Arket,Yellow,Denim,Regular,Sport,Trendy,N/A,Medium,Comfortable,114.09,3.6,Apple,0
+795,Maxi Dress 795,Female,Dresses,Maxi Dress,Arket,Red,Denim,Loose,Work,Sporty,N/A,Long,Elegant,154.5,3.6,Pear,1
+796,Heels 796,Female,Shoes,Heels,Gap,Purple,Viscose,Loose,Party,Minimalist,N/A,N/A,Comfortable,188.48,4.4,Rectangle,1
+797,Jacket 797,Female,Outerwear,Jacket,Gap,Black,Wool,Fitted,Party,Sporty,N/A,N/A,Trendy,28.85,3.1,Rectangle,0
+798,Scarf 798,Female,Accessories,Scarf,Arket,Purple,Wool,Fitted,Sport,Sporty,N/A,N/A,Elegant,124.74,3.1,Rectangle,0
+799,Trousers 799,Female,Bottoms,Trousers,Mango,Blue,Polyester,Oversized,Party,Classic,N/A,Medium,Trendy,182.55,3.3,Hourglass,1
+800,Tank Top 800,Female,Tops,Tank Top,Uniqlo,Yellow,Linen,Oversized,Party,Classic,Long,N/A,Elegant,35.76,4.3,Apple,1
+801,Mini Dress 801,Female,Dresses,Mini Dress,Asos,Yellow,Leather,Oversized,Work,Trendy,N/A,Long,Trendy,198.15,3.8,Pear,0
+802,Jacket 802,Female,Outerwear,Jacket,H&M,Brown,Cotton,Oversized,Casual,Minimalist,N/A,N/A,Casual,166.76,4.8,Pear,0
+803,Heels 803,Female,Shoes,Heels,Cos,Purple,Wool,Regular,Formal,Minimalist,N/A,N/A,Trendy,130.49,3.2,Rectangle,1
+804,Sneakers 804,Female,Shoes,Sneakers,Arket,Black,Polyester,Loose,Casual,Vintage,N/A,N/A,Comfortable,80.97,3.9,Pear,0
+805,Heels 805,Female,Shoes,Heels,Uniqlo,Pink,Polyester,Loose,Work,Sporty,N/A,N/A,Comfortable,98.72,4.9,Pear,0
+806,Sweater 806,Female,Tops,Sweater,Gap,Yellow,Viscose,Loose,Work,Vintage,Short,N/A,Casual,90.55,3.5,Apple,1
+807,Maxi Dress 807,Female,Dresses,Maxi Dress,Gap,Purple,Denim,Oversized,Casual,Minimalist,N/A,Long,Elegant,68.48,4.6,Apple,1
+808,Boots 808,Female,Shoes,Boots,Gap,Green,Wool,Oversized,Sport,Sporty,N/A,N/A,Elegant,66.25,3.0,Apple,1
+809,Mini Dress 809,Female,Dresses,Mini Dress,H&M,Black,Cotton,Fitted,Party,Minimalist,N/A,Medium,Casual,137.59,3.1,Rectangle,1
+810,Blouse 810,Female,Tops,Blouse,Arket,Pink,Polyester,Fitted,Party,Sporty,3/4,N/A,Comfortable,53.16,3.9,Hourglass,0
+811,Coat 811,Female,Outerwear,Coat,Arket,Red,Linen,Fitted,Casual,Bohemian,N/A,N/A,Casual,183.05,4.7,Pear,1
+812,Scarf 812,Female,Accessories,Scarf,H&M,Blue,Denim,Regular,Work,Bohemian,N/A,N/A,Elegant,108.92,3.2,Hourglass,0
+813,Jeans 813,Female,Bottoms,Jeans,Arket,Yellow,Denim,Loose,Work,Trendy,N/A,Medium,Trendy,93.42,4.3,Rectangle,0
+814,Trousers 814,Female,Bottoms,Trousers,Mango,Yellow,Silk,Slim,Sport,Minimalist,N/A,Medium,Elegant,82.25,3.7,Rectangle,1
+815,Maxi Dress 815,Female,Dresses,Maxi Dress,Zara,Yellow,Denim,Slim,Formal,Sporty,N/A,Short,Elegant,98.43,3.4,Apple,0
+816,Belt 816,Female,Accessories,Belt,Uniqlo,Brown,Cotton,Oversized,Party,Vintage,N/A,N/A,Elegant,151.74,3.8,Pear,1
+817,Jewelry 817,Female,Accessories,Jewelry,Zara,Purple,Denim,Loose,Sport,Vintage,N/A,N/A,Elegant,106.94,4.8,Pear,1
+818,Flats 818,Female,Shoes,Flats,Uniqlo,Brown,Cotton,Loose,Party,Vintage,N/A,N/A,Comfortable,27.95,5.0,Hourglass,0
+819,Blazer 819,Female,Outerwear,Blazer,Asos,Yellow,Linen,Loose,Party,Classic,N/A,N/A,Comfortable,20.42,3.5,Apple,1
+820,Boots 820,Female,Shoes,Boots,Mango,Red,Linen,Slim,Sport,Sporty,N/A,N/A,Trendy,76.88,3.6,Rectangle,1
+821,Casual Dress 821,Female,Dresses,Casual Dress,Arket,Yellow,Cotton,Oversized,Sport,Vintage,N/A,Long,Casual,195.94,3.1,Apple,0
+822,Sneakers 822,Female,Shoes,Sneakers,Mango,Grey,Viscose,Regular,Casual,Classic,N/A,N/A,Casual,46.12,4.8,Apple,1
+823,Belt 823,Female,Accessories,Belt,Arket,Blue,Wool,Regular,Sport,Bohemian,N/A,N/A,Comfortable,34.22,4.4,Pear,1
+824,Shorts 824,Female,Bottoms,Shorts,Arket,Brown,Linen,Oversized,Work,Minimalist,N/A,Long,Trendy,181.62,3.3,Rectangle,0
+825,Bag 825,Female,Accessories,Bag,H&M,Blue,Polyester,Fitted,Party,Sporty,N/A,N/A,Comfortable,66.66,3.0,Pear,1
+826,Sneakers 826,Female,Shoes,Sneakers,Zara,Purple,Wool,Slim,Formal,Vintage,N/A,N/A,Comfortable,164.85,4.2,Rectangle,1
+827,Cardigan 827,Female,Outerwear,Cardigan,H&M,Blue,Wool,Fitted,Casual,Sporty,N/A,N/A,Elegant,184.39,4.2,Pear,0
+828,Skirt 828,Female,Bottoms,Skirt,Asos,Blue,Silk,Slim,Formal,Minimalist,N/A,Short,Elegant,74.63,3.7,Apple,1
+829,Sweater 829,Female,Tops,Sweater,Asos,Red,Wool,Regular,Party,Trendy,Short,N/A,Elegant,100.67,4.3,Rectangle,1
+830,Trousers 830,Female,Bottoms,Trousers,Gap,Green,Polyester,Regular,Party,Minimalist,N/A,Medium,Casual,101.8,4.5,Pear,1
+831,Sneakers 831,Female,Shoes,Sneakers,Asos,Pink,Linen,Loose,Sport,Trendy,N/A,N/A,Comfortable,64.21,3.2,Rectangle,1
+832,Evening Dress 832,Female,Dresses,Evening Dress,Asos,Grey,Polyester,Loose,Sport,Classic,N/A,Short,Trendy,189.59,4.8,Rectangle,1
+833,Bag 833,Female,Accessories,Bag,Arket,Blue,Cotton,Oversized,Party,Sporty,N/A,N/A,Casual,40.3,4.4,Rectangle,1
+834,Flats 834,Female,Shoes,Flats,Zara,Blue,Linen,Oversized,Work,Classic,N/A,N/A,Elegant,119.33,4.3,Hourglass,1
+835,Casual Dress 835,Female,Dresses,Casual Dress,Mango,Yellow,Cotton,Regular,Party,Classic,N/A,Short,Trendy,122.72,3.9,Pear,1
+836,Leggings 836,Female,Bottoms,Leggings,Arket,Pink,Cotton,Regular,Formal,Minimalist,N/A,Long,Elegant,86.55,4.0,Rectangle,1
+837,Jacket 837,Female,Outerwear,Jacket,H&M,Red,Cotton,Oversized,Party,Classic,N/A,N/A,Comfortable,151.34,3.1,Hourglass,0
+838,Flats 838,Female,Shoes,Flats,Gap,Grey,Polyester,Loose,Work,Bohemian,N/A,N/A,Trendy,93.66,4.5,Rectangle,1
+839,Evening Dress 839,Female,Dresses,Evening Dress,H&M,Purple,Leather,Loose,Sport,Minimalist,N/A,Long,Elegant,55.74,4.0,Pear,1
+840,Trousers 840,Female,Bottoms,Trousers,Asos,Grey,Denim,Regular,Casual,Sporty,N/A,Medium,Trendy,70.48,4.5,Hourglass,1
+841,Bag 841,Female,Accessories,Bag,Asos,White,Viscose,Fitted,Work,Bohemian,N/A,N/A,Comfortable,137.89,3.6,Hourglass,0
+842,Evening Dress 842,Female,Dresses,Evening Dress,Zara,Red,Denim,Regular,Casual,Minimalist,N/A,Medium,Elegant,194.76,3.7,Hourglass,0
+843,Mini Dress 843,Female,Dresses,Mini Dress,Mango,Purple,Wool,Loose,Formal,Trendy,N/A,Short,Elegant,92.5,3.1,Pear,1
+844,Skirt 844,Female,Bottoms,Skirt,Asos,Purple,Denim,Loose,Formal,Vintage,N/A,Long,Trendy,39.01,4.4,Rectangle,1
+845,Coat 845,Female,Outerwear,Coat,Uniqlo,Green,Denim,Regular,Casual,Classic,N/A,N/A,Casual,188.79,3.2,Pear,0
+846,Evening Dress 846,Female,Dresses,Evening Dress,Uniqlo,Black,Silk,Oversized,Formal,Trendy,N/A,Long,Comfortable,138.68,4.8,Apple,0
+847,Maxi Dress 847,Female,Dresses,Maxi Dress,Mango,Yellow,Cotton,Slim,Party,Bohemian,N/A,Short,Casual,81.28,5.0,Hourglass,0
+848,Sneakers 848,Female,Shoes,Sneakers,H&M,Brown,Viscose,Oversized,Casual,Trendy,N/A,N/A,Casual,41.65,3.5,Pear,1
+849,Sneakers 849,Female,Shoes,Sneakers,Asos,Yellow,Leather,Loose,Party,Bohemian,N/A,N/A,Casual,188.65,3.8,Apple,1
+850,T-shirt 850,Female,Tops,T-shirt,Arket,Purple,Polyester,Regular,Sport,Vintage,Short,N/A,Trendy,151.69,3.7,Pear,1
+851,Shorts 851,Female,Bottoms,Shorts,Mango,Brown,Wool,Regular,Work,Sporty,N/A,Medium,Comfortable,64.86,3.7,Pear,1
+852,Skirt 852,Female,Bottoms,Skirt,Uniqlo,Grey,Denim,Oversized,Work,Classic,N/A,Short,Casual,39.99,3.9,Apple,1
+853,Heels 853,Female,Shoes,Heels,Gap,Grey,Polyester,Loose,Casual,Trendy,N/A,N/A,Elegant,138.87,4.5,Pear,1
+854,Boots 854,Female,Shoes,Boots,Mango,Green,Wool,Loose,Party,Minimalist,N/A,N/A,Comfortable,185.86,5.0,Pear,0
+855,Jacket 855,Female,Outerwear,Jacket,Asos,Brown,Leather,Slim,Casual,Vintage,N/A,N/A,Trendy,109.58,4.0,Hourglass,0
+856,Blazer 856,Female,Outerwear,Blazer,Arket,Brown,Viscose,Oversized,Sport,Vintage,N/A,N/A,Trendy,166.82,3.1,Pear,0
+857,Heels 857,Female,Shoes,Heels,Mango,Purple,Silk,Regular,Party,Classic,N/A,N/A,Casual,129.58,3.4,Hourglass,1
+858,Maxi Dress 858,Female,Dresses,Maxi Dress,Cos,White,Denim,Loose,Work,Minimalist,N/A,Short,Elegant,141.01,4.8,Apple,1
+859,Shorts 859,Female,Bottoms,Shorts,Gap,Yellow,Wool,Fitted,Work,Minimalist,N/A,Medium,Comfortable,192.1,4.4,Pear,1
+860,Jeans 860,Female,Bottoms,Jeans,Cos,Grey,Viscose,Fitted,Sport,Classic,N/A,Medium,Elegant,198.77,4.5,Rectangle,1
+861,Skirt 861,Female,Bottoms,Skirt,H&M,Brown,Wool,Regular,Formal,Bohemian,N/A,Medium,Trendy,73.76,4.7,Rectangle,0
+862,Mini Dress 862,Female,Dresses,Mini Dress,Arket,Purple,Linen,Slim,Work,Sporty,N/A,Short,Comfortable,141.05,4.4,Apple,1
+863,Belt 863,Female,Accessories,Belt,Cos,Green,Linen,Fitted,Work,Trendy,N/A,N/A,Elegant,91.71,3.6,Hourglass,1
+864,Leggings 864,Female,Bottoms,Leggings,Zara,Brown,Denim,Oversized,Work,Bohemian,N/A,Long,Elegant,194.25,4.5,Rectangle,1
+865,Shorts 865,Female,Bottoms,Shorts,Mango,Red,Cotton,Regular,Casual,Minimalist,N/A,Medium,Comfortable,70.75,4.1,Pear,1
+866,T-shirt 866,Female,Tops,T-shirt,Asos,Red,Leather,Fitted,Work,Minimalist,Long,N/A,Trendy,100.52,4.6,Pear,1
+867,Casual Dress 867,Female,Dresses,Casual Dress,Mango,Red,Viscose,Slim,Formal,Bohemian,N/A,Medium,Elegant,72.88,3.6,Hourglass,1
+868,Evening Dress 868,Female,Dresses,Evening Dress,Mango,Yellow,Denim,Oversized,Casual,Sporty,N/A,Long,Trendy,140.75,4.4,Apple,1
+869,Evening Dress 869,Female,Dresses,Evening Dress,Arket,Grey,Leather,Loose,Party,Minimalist,N/A,Long,Casual,31.62,4.2,Hourglass,1
+870,Sneakers 870,Female,Shoes,Sneakers,Cos,Brown,Viscose,Fitted,Work,Trendy,N/A,N/A,Elegant,101.81,3.4,Rectangle,1
+871,Shorts 871,Female,Bottoms,Shorts,Cos,Black,Silk,Loose,Sport,Bohemian,N/A,Long,Comfortable,44.03,3.1,Hourglass,1
+872,Mini Dress 872,Female,Dresses,Mini Dress,Zara,Blue,Leather,Fitted,Sport,Sporty,N/A,Medium,Comfortable,95.44,4.6,Hourglass,0
+873,Sneakers 873,Female,Shoes,Sneakers,Asos,Black,Wool,Loose,Work,Classic,N/A,N/A,Trendy,109.5,3.8,Apple,1
+874,Mini Dress 874,Female,Dresses,Mini Dress,Arket,Green,Wool,Slim,Sport,Classic,N/A,Medium,Casual,125.78,3.5,Pear,1
+875,Bag 875,Female,Accessories,Bag,Asos,White,Viscose,Slim,Party,Vintage,N/A,N/A,Casual,184.14,4.5,Pear,1
+876,Shirt 876,Female,Tops,Shirt,Arket,Yellow,Cotton,Loose,Work,Sporty,Short,N/A,Comfortable,75.59,4.2,Rectangle,0
+877,Sweater 877,Female,Tops,Sweater,H&M,Red,Wool,Loose,Work,Sporty,Long,N/A,Elegant,137.02,4.3,Rectangle,1
+878,Sneakers 878,Female,Shoes,Sneakers,Gap,Purple,Leather,Oversized,Work,Bohemian,N/A,N/A,Trendy,44.61,4.5,Apple,0
+879,Cardigan 879,Female,Outerwear,Cardigan,Gap,Yellow,Cotton,Fitted,Work,Sporty,N/A,N/A,Comfortable,71.76,3.7,Hourglass,1
+880,T-shirt 880,Female,Tops,T-shirt,Uniqlo,Blue,Viscose,Regular,Work,Bohemian,Sleeveless,N/A,Elegant,20.07,4.2,Pear,1
+881,Shirt 881,Female,Tops,Shirt,Uniqlo,White,Denim,Regular,Work,Minimalist,3/4,N/A,Casual,192.07,4.8,Hourglass,1
+882,Boots 882,Female,Shoes,Boots,Gap,Pink,Wool,Fitted,Formal,Trendy,N/A,N/A,Trendy,145.58,4.1,Apple,1
+883,Shirt 883,Female,Tops,Shirt,Uniqlo,Black,Denim,Slim,Work,Classic,Long,N/A,Comfortable,51.8,3.6,Apple,1
+884,Jacket 884,Female,Outerwear,Jacket,Asos,Red,Wool,Loose,Sport,Sporty,N/A,N/A,Trendy,164.55,3.7,Hourglass,0
+885,Sneakers 885,Female,Shoes,Sneakers,Uniqlo,Black,Wool,Regular,Sport,Trendy,N/A,N/A,Comfortable,71.88,3.5,Apple,0
+886,Shirt 886,Female,Tops,Shirt,Zara,Yellow,Silk,Loose,Party,Vintage,Long,N/A,Trendy,181.98,3.9,Apple,1
+887,Sweater 887,Female,Tops,Sweater,Arket,White,Linen,Loose,Formal,Vintage,Long,N/A,Comfortable,79.18,4.3,Apple,0
+888,Trousers 888,Female,Bottoms,Trousers,Uniqlo,Blue,Cotton,Oversized,Casual,Classic,N/A,Long,Comfortable,177.24,4.5,Apple,1
+889,Maxi Dress 889,Female,Dresses,Maxi Dress,Gap,Blue,Linen,Oversized,Work,Bohemian,N/A,Short,Comfortable,186.95,3.1,Apple,1
+890,Maxi Dress 890,Female,Dresses,Maxi Dress,H&M,Green,Viscose,Regular,Formal,Minimalist,N/A,Short,Trendy,133.51,3.2,Hourglass,1
+891,Jacket 891,Female,Outerwear,Jacket,Arket,Pink,Wool,Fitted,Casual,Trendy,N/A,N/A,Elegant,182.52,3.8,Pear,1
+892,Casual Dress 892,Female,Dresses,Casual Dress,Arket,Green,Wool,Slim,Sport,Bohemian,N/A,Short,Comfortable,172.72,3.0,Pear,1
+893,Sweater 893,Female,Tops,Sweater,H&M,Pink,Leather,Loose,Formal,Sporty,Short,N/A,Casual,117.66,5.0,Rectangle,1
+894,Maxi Dress 894,Female,Dresses,Maxi Dress,H&M,Brown,Denim,Fitted,Work,Minimalist,N/A,Short,Casual,116.51,3.9,Apple,1
+895,Sweater 895,Female,Tops,Sweater,H&M,Green,Denim,Oversized,Party,Trendy,3/4,N/A,Trendy,125.09,3.7,Apple,1
+896,Blazer 896,Female,Outerwear,Blazer,H&M,Brown,Wool,Regular,Party,Bohemian,N/A,N/A,Elegant,21.48,4.8,Rectangle,1
+897,Skirt 897,Female,Bottoms,Skirt,Cos,Pink,Viscose,Regular,Party,Minimalist,N/A,Medium,Elegant,112.24,4.1,Rectangle,0
+898,Skirt 898,Female,Bottoms,Skirt,Gap,Black,Silk,Loose,Work,Minimalist,N/A,Short,Casual,197.7,4.8,Apple,1
+899,Blazer 899,Female,Outerwear,Blazer,Gap,Grey,Linen,Fitted,Formal,Classic,N/A,N/A,Trendy,24.41,4.6,Pear,0
+900,Jeans 900,Female,Bottoms,Jeans,H&M,Blue,Viscose,Oversized,Sport,Minimalist,N/A,Long,Casual,187.02,4.7,Hourglass,1
+901,Sweater 901,Female,Tops,Sweater,Mango,Grey,Linen,Loose,Work,Trendy,3/4,N/A,Trendy,149.1,4.7,Rectangle,1
+902,Sweater 902,Female,Tops,Sweater,Mango,Green,Leather,Slim,Sport,Classic,3/4,N/A,Casual,146.14,4.5,Pear,1
+903,Blazer 903,Female,Outerwear,Blazer,Zara,Black,Silk,Regular,Sport,Bohemian,N/A,N/A,Casual,47.53,4.6,Hourglass,1
+904,Sweater 904,Female,Tops,Sweater,H&M,Purple,Denim,Fitted,Work,Minimalist,Sleeveless,N/A,Comfortable,70.79,3.5,Apple,1
+905,Sweater 905,Female,Tops,Sweater,Gap,Blue,Wool,Loose,Casual,Bohemian,Long,N/A,Trendy,55.37,3.5,Pear,1
+906,Belt 906,Female,Accessories,Belt,Uniqlo,Red,Linen,Slim,Work,Sporty,N/A,N/A,Trendy,65.58,3.5,Rectangle,1
+907,Shirt 907,Female,Tops,Shirt,Mango,Green,Linen,Slim,Casual,Vintage,Sleeveless,N/A,Comfortable,108.28,3.1,Hourglass,1
+908,Flats 908,Female,Shoes,Flats,H&M,Green,Cotton,Oversized,Formal,Sporty,N/A,N/A,Trendy,77.51,3.3,Apple,1
+909,Heels 909,Female,Shoes,Heels,Uniqlo,Green,Denim,Regular,Work,Classic,N/A,N/A,Trendy,45.32,4.4,Hourglass,1
+910,Shorts 910,Female,Bottoms,Shorts,Arket,White,Cotton,Regular,Work,Vintage,N/A,Long,Trendy,66.49,4.0,Pear,1
+911,Coat 911,Female,Outerwear,Coat,Cos,Green,Cotton,Regular,Sport,Vintage,N/A,N/A,Comfortable,92.35,4.7,Pear,1
+912,Sweater 912,Female,Tops,Sweater,Gap,Green,Viscose,Oversized,Party,Vintage,3/4,N/A,Elegant,74.27,4.9,Rectangle,1
+913,Skirt 913,Female,Bottoms,Skirt,Asos,Grey,Leather,Slim,Work,Bohemian,N/A,Long,Elegant,112.08,4.9,Rectangle,1
+914,Sneakers 914,Female,Shoes,Sneakers,Asos,Green,Cotton,Slim,Sport,Vintage,N/A,N/A,Elegant,120.77,3.0,Pear,0
+915,Leggings 915,Female,Bottoms,Leggings,Uniqlo,Brown,Polyester,Slim,Work,Trendy,N/A,Short,Casual,104.65,3.1,Apple,1
+916,Belt 916,Female,Accessories,Belt,Asos,Pink,Wool,Loose,Sport,Sporty,N/A,N/A,Casual,101.76,3.5,Pear,1
+917,Jewelry 917,Female,Accessories,Jewelry,Cos,Green,Viscose,Loose,Sport,Vintage,N/A,N/A,Casual,83.04,4.8,Apple,0
+918,Leggings 918,Female,Bottoms,Leggings,Arket,Brown,Denim,Loose,Party,Trendy,N/A,Long,Comfortable,50.52,4.6,Apple,1
+919,T-shirt 919,Female,Tops,T-shirt,Cos,Brown,Leather,Oversized,Casual,Minimalist,3/4,N/A,Trendy,69.04,4.7,Rectangle,1
+920,Blazer 920,Female,Outerwear,Blazer,Gap,Purple,Viscose,Slim,Casual,Vintage,N/A,N/A,Comfortable,78.51,3.3,Pear,1
+921,Coat 921,Female,Outerwear,Coat,Uniqlo,Yellow,Silk,Slim,Formal,Trendy,N/A,N/A,Elegant,55.23,3.1,Pear,0
+922,Scarf 922,Female,Accessories,Scarf,Zara,Purple,Wool,Oversized,Casual,Vintage,N/A,N/A,Comfortable,39.89,4.7,Rectangle,1
+923,Tank Top 923,Female,Tops,Tank Top,Zara,Brown,Viscose,Slim,Sport,Bohemian,3/4,N/A,Casual,60.94,3.3,Rectangle,0
+924,Shorts 924,Female,Bottoms,Shorts,Asos,Yellow,Wool,Slim,Formal,Minimalist,N/A,Long,Trendy,90.21,4.7,Pear,1
+925,Boots 925,Female,Shoes,Boots,Uniqlo,Grey,Wool,Fitted,Sport,Trendy,N/A,N/A,Trendy,70.05,3.8,Rectangle,0
+926,Bag 926,Female,Accessories,Bag,Mango,Red,Polyester,Regular,Work,Trendy,N/A,N/A,Elegant,173.57,3.5,Rectangle,1
+927,Evening Dress 927,Female,Dresses,Evening Dress,Mango,Purple,Cotton,Fitted,Casual,Vintage,N/A,Short,Comfortable,53.62,3.9,Rectangle,0
+928,Boots 928,Female,Shoes,Boots,Zara,Grey,Linen,Fitted,Sport,Classic,N/A,N/A,Casual,144.89,4.3,Apple,1
+929,Jacket 929,Female,Outerwear,Jacket,Uniqlo,Purple,Cotton,Regular,Party,Minimalist,N/A,N/A,Trendy,146.35,4.7,Hourglass,1
+930,Tank Top 930,Female,Tops,Tank Top,Zara,Blue,Leather,Fitted,Sport,Minimalist,3/4,N/A,Comfortable,112.69,3.3,Apple,1
+931,Coat 931,Female,Outerwear,Coat,Asos,Green,Polyester,Oversized,Work,Classic,N/A,N/A,Casual,173.39,4.1,Hourglass,1
+932,Jacket 932,Female,Outerwear,Jacket,Uniqlo,Green,Viscose,Slim,Casual,Classic,N/A,N/A,Comfortable,29.41,3.5,Rectangle,1
+933,Bag 933,Female,Accessories,Bag,Cos,Blue,Viscose,Regular,Party,Bohemian,N/A,N/A,Comfortable,40.31,4.1,Rectangle,1
+934,Blouse 934,Female,Tops,Blouse,Gap,Yellow,Linen,Fitted,Formal,Minimalist,Long,N/A,Elegant,85.5,4.7,Hourglass,1
+935,Jeans 935,Female,Bottoms,Jeans,Cos,Brown,Cotton,Fitted,Formal,Trendy,N/A,Short,Comfortable,108.17,4.0,Hourglass,1
+936,Trousers 936,Female,Bottoms,Trousers,Asos,Pink,Denim,Regular,Casual,Vintage,N/A,Medium,Trendy,61.1,3.4,Rectangle,1
+937,Flats 937,Female,Shoes,Flats,Asos,Yellow,Viscose,Regular,Work,Minimalist,N/A,N/A,Comfortable,85.64,4.7,Apple,1
+938,Boots 938,Female,Shoes,Boots,Cos,Blue,Leather,Regular,Sport,Classic,N/A,N/A,Casual,146.99,4.5,Apple,1
+939,Blouse 939,Female,Tops,Blouse,Mango,Green,Cotton,Fitted,Work,Minimalist,3/4,N/A,Comfortable,130.19,3.9,Pear,0
+940,Leggings 940,Female,Bottoms,Leggings,Zara,Red,Silk,Slim,Party,Sporty,N/A,Medium,Trendy,114.08,3.3,Rectangle,1
+941,Jewelry 941,Female,Accessories,Jewelry,H&M,Yellow,Cotton,Fitted,Casual,Sporty,N/A,N/A,Casual,108.75,3.5,Pear,1
+942,Mini Dress 942,Female,Dresses,Mini Dress,Zara,Yellow,Linen,Oversized,Party,Bohemian,N/A,Long,Trendy,65.1,3.8,Pear,1
+943,Flats 943,Female,Shoes,Flats,Zara,Grey,Wool,Loose,Formal,Bohemian,N/A,N/A,Elegant,147.76,4.9,Apple,1
+944,Blazer 944,Female,Outerwear,Blazer,Cos,Red,Polyester,Oversized,Casual,Bohemian,N/A,N/A,Elegant,105.51,4.6,Rectangle,1
+945,Coat 945,Female,Outerwear,Coat,H&M,Brown,Wool,Regular,Formal,Vintage,N/A,N/A,Trendy,133.93,3.8,Pear,1
+946,Heels 946,Female,Shoes,Heels,H&M,Pink,Cotton,Regular,Sport,Trendy,N/A,N/A,Elegant,167.3,4.3,Hourglass,0
+947,Leggings 947,Female,Bottoms,Leggings,Zara,Black,Silk,Fitted,Formal,Classic,N/A,Medium,Elegant,188.0,3.7,Apple,1
+948,Heels 948,Female,Shoes,Heels,Zara,Yellow,Cotton,Fitted,Work,Minimalist,N/A,N/A,Comfortable,98.92,3.1,Pear,0
+949,Flats 949,Female,Shoes,Flats,Uniqlo,Green,Polyester,Loose,Work,Bohemian,N/A,N/A,Casual,54.47,3.3,Pear,1
+950,Jeans 950,Female,Bottoms,Jeans,Cos,Yellow,Denim,Fitted,Work,Classic,N/A,Short,Casual,166.56,4.8,Hourglass,1
+951,Shorts 951,Female,Bottoms,Shorts,Zara,Grey,Denim,Oversized,Sport,Bohemian,N/A,Medium,Casual,94.38,4.8,Hourglass,1
+952,Scarf 952,Female,Accessories,Scarf,Zara,Green,Linen,Regular,Party,Sporty,N/A,N/A,Elegant,162.54,4.2,Apple,1
+953,Shirt 953,Female,Tops,Shirt,Asos,Blue,Denim,Loose,Party,Bohemian,Long,N/A,Trendy,162.18,4.3,Pear,1
+954,Shirt 954,Female,Tops,Shirt,Asos,Red,Linen,Loose,Party,Bohemian,3/4,N/A,Comfortable,180.25,3.8,Apple,0
+955,Maxi Dress 955,Female,Dresses,Maxi Dress,Gap,Pink,Leather,Loose,Formal,Bohemian,N/A,Medium,Trendy,38.1,4.0,Apple,1
+956,Leggings 956,Female,Bottoms,Leggings,Cos,Blue,Viscose,Oversized,Work,Sporty,N/A,Medium,Comfortable,108.06,3.9,Apple,1
+957,Mini Dress 957,Female,Dresses,Mini Dress,Gap,Pink,Viscose,Oversized,Work,Sporty,N/A,Long,Elegant,63.6,3.3,Apple,0
+958,Blazer 958,Female,Outerwear,Blazer,Mango,Blue,Polyester,Slim,Party,Bohemian,N/A,N/A,Trendy,70.42,3.3,Pear,0
+959,Boots 959,Female,Shoes,Boots,Arket,Pink,Linen,Fitted,Casual,Minimalist,N/A,N/A,Trendy,136.04,3.6,Hourglass,0
+960,Flats 960,Female,Shoes,Flats,Cos,Green,Leather,Slim,Formal,Classic,N/A,N/A,Trendy,135.86,4.2,Hourglass,1
+961,Coat 961,Female,Outerwear,Coat,Mango,White,Cotton,Fitted,Casual,Vintage,N/A,N/A,Casual,23.21,4.1,Hourglass,0
+962,Jacket 962,Female,Outerwear,Jacket,Arket,Green,Denim,Loose,Work,Sporty,N/A,N/A,Trendy,157.81,4.0,Pear,0
+963,Mini Dress 963,Female,Dresses,Mini Dress,Asos,Green,Linen,Loose,Casual,Classic,N/A,Medium,Trendy,128.39,4.0,Rectangle,1
+964,Casual Dress 964,Female,Dresses,Casual Dress,Uniqlo,Red,Polyester,Loose,Formal,Vintage,N/A,Medium,Comfortable,52.82,4.9,Pear,1
+965,Jeans 965,Female,Bottoms,Jeans,Uniqlo,Purple,Wool,Fitted,Work,Minimalist,N/A,Short,Elegant,75.91,3.9,Hourglass,1
+966,Casual Dress 966,Female,Dresses,Casual Dress,Zara,Yellow,Denim,Regular,Party,Bohemian,N/A,Short,Casual,137.22,4.7,Hourglass,1
+967,Blouse 967,Female,Tops,Blouse,Gap,Green,Polyester,Slim,Sport,Bohemian,3/4,N/A,Elegant,173.78,4.4,Rectangle,0
+968,Shirt 968,Female,Tops,Shirt,Asos,Yellow,Silk,Oversized,Party,Trendy,Sleeveless,N/A,Elegant,165.0,4.6,Hourglass,1
+969,Leggings 969,Female,Bottoms,Leggings,Gap,Yellow,Viscose,Regular,Sport,Bohemian,N/A,Long,Elegant,186.07,3.1,Rectangle,0
+970,Casual Dress 970,Female,Dresses,Casual Dress,Arket,Pink,Cotton,Regular,Sport,Bohemian,N/A,Short,Elegant,81.04,3.1,Pear,1
+971,Tank Top 971,Female,Tops,Tank Top,Asos,Grey,Viscose,Slim,Party,Sporty,Short,N/A,Trendy,107.9,3.0,Pear,0
+972,Mini Dress 972,Female,Dresses,Mini Dress,Arket,Black,Viscose,Regular,Casual,Sporty,N/A,Medium,Elegant,73.48,3.1,Rectangle,1
+973,T-shirt 973,Female,Tops,T-shirt,Gap,Black,Cotton,Regular,Work,Vintage,Short,N/A,Comfortable,158.62,3.3,Pear,1
+974,Flats 974,Female,Shoes,Flats,Arket,White,Viscose,Slim,Work,Sporty,N/A,N/A,Casual,159.89,3.6,Hourglass,1
+975,Coat 975,Female,Outerwear,Coat,Mango,White,Silk,Loose,Casual,Classic,N/A,N/A,Comfortable,199.91,3.5,Pear,1
+976,Coat 976,Female,Outerwear,Coat,Cos,Grey,Polyester,Oversized,Work,Minimalist,N/A,N/A,Casual,121.27,3.3,Pear,1
+977,Cardigan 977,Female,Outerwear,Cardigan,Asos,Grey,Linen,Loose,Sport,Vintage,N/A,N/A,Trendy,141.18,4.7,Rectangle,1
+978,Trousers 978,Female,Bottoms,Trousers,H&M,Green,Silk,Slim,Sport,Minimalist,N/A,Medium,Trendy,66.56,4.4,Apple,1
+979,Sneakers 979,Female,Shoes,Sneakers,Arket,Grey,Wool,Slim,Sport,Sporty,N/A,N/A,Comfortable,166.73,5.0,Rectangle,0
+980,Leggings 980,Female,Bottoms,Leggings,H&M,Blue,Leather,Oversized,Formal,Classic,N/A,Short,Trendy,181.87,4.2,Apple,0
+981,Cardigan 981,Female,Outerwear,Cardigan,Mango,Yellow,Silk,Oversized,Work,Vintage,N/A,N/A,Elegant,169.76,4.1,Apple,1
+982,Skirt 982,Female,Bottoms,Skirt,Arket,Grey,Wool,Fitted,Party,Trendy,N/A,Medium,Trendy,196.47,4.1,Pear,1
+983,Belt 983,Female,Accessories,Belt,Zara,Grey,Denim,Fitted,Sport,Bohemian,N/A,N/A,Casual,45.55,3.6,Apple,1
+984,Mini Dress 984,Female,Dresses,Mini Dress,H&M,White,Cotton,Oversized,Formal,Vintage,N/A,Long,Comfortable,169.8,3.6,Pear,1
+985,Cardigan 985,Female,Outerwear,Cardigan,Gap,White,Wool,Slim,Casual,Trendy,N/A,N/A,Comfortable,193.51,3.3,Apple,1
+986,Tank Top 986,Female,Tops,Tank Top,Uniqlo,Purple,Linen,Slim,Party,Vintage,Sleeveless,N/A,Trendy,82.27,3.7,Hourglass,0
+987,Blazer 987,Female,Outerwear,Blazer,Mango,Pink,Viscose,Regular,Formal,Minimalist,N/A,N/A,Trendy,37.64,4.4,Rectangle,1
+988,Belt 988,Female,Accessories,Belt,H&M,Green,Wool,Slim,Formal,Minimalist,N/A,N/A,Elegant,111.29,4.6,Pear,1
+989,Sweater 989,Female,Tops,Sweater,Mango,Brown,Cotton,Regular,Formal,Minimalist,3/4,N/A,Casual,168.45,3.8,Rectangle,0
+990,Sweater 990,Female,Tops,Sweater,Asos,Grey,Linen,Regular,Formal,Classic,Long,N/A,Elegant,48.2,4.9,Hourglass,1
+991,Tank Top 991,Female,Tops,Tank Top,Mango,White,Polyester,Oversized,Party,Sporty,3/4,N/A,Elegant,158.09,4.3,Pear,0
+992,Jeans 992,Female,Bottoms,Jeans,Cos,Pink,Linen,Regular,Work,Sporty,N/A,Medium,Trendy,53.72,4.8,Hourglass,1
+993,Heels 993,Female,Shoes,Heels,H&M,Pink,Wool,Slim,Work,Trendy,N/A,N/A,Trendy,108.83,3.4,Pear,1
+994,Flats 994,Female,Shoes,Flats,Mango,Pink,Denim,Loose,Casual,Trendy,N/A,N/A,Casual,147.15,3.6,Pear,1
+995,Jacket 995,Female,Outerwear,Jacket,Cos,Blue,Leather,Slim,Work,Vintage,N/A,N/A,Comfortable,121.28,4.6,Hourglass,1
+996,Mini Dress 996,Female,Dresses,Mini Dress,Mango,Yellow,Denim,Fitted,Formal,Trendy,N/A,Long,Casual,71.51,3.4,Rectangle,1
+997,Skirt 997,Female,Bottoms,Skirt,Asos,White,Denim,Slim,Formal,Trendy,N/A,Long,Elegant,49.2,3.8,Rectangle,1
+998,Sneakers 998,Female,Shoes,Sneakers,Mango,Pink,Cotton,Oversized,Formal,Vintage,N/A,N/A,Trendy,121.28,4.9,Hourglass,1
+999,Evening Dress 999,Female,Dresses,Evening Dress,Cos,Green,Cotton,Regular,Sport,Bohemian,N/A,Long,Casual,128.05,3.2,Pear,0
+1000,Casual Dress 1000,Female,Dresses,Casual Dress,Gap,Grey,Wool,Loose,Party,Sporty,N/A,Short,Comfortable,89.83,3.3,Apple,1
